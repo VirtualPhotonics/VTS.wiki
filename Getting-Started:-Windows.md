@@ -8,3 +8,17 @@ Proud to use:<br/>
 <a href="http://www.jetbrains.com/resharper/features/index.html?linklogos">![ReSharper](http://www.jetbrains.com/resharper/features/rs/rs1/rs125x37_white.gif)</a>
 
 ## Getting the Source Code
+
+Clone the source code from GitHub:
+* Create a new folder on your machine.
+* Right-click on the folder and select **Git Bash Here**
+
+![GitBash](/VirtualPhotonics/VTS/wiki/image/getting-started-bash.png)
+
+* Type git clone https://github.com/VirtualPhotonics/VTS.git
+
+![GitBash](/VirtualPhotonics/VTS/wiki/image/getting-started-bash-clone.png)
+
+* Once the files are cloned, open the solution file in Visual Studio <vts_root>/src/Vts.sln
+* It is possible to build the solution and run the GUI [without Visual Studio](/VirtualPhotonics/VTS/wiki/Without-Visual-Studio)
+* For intructions on running the GUI interface go to [Compile and run the VTS GUI](/VirtualPhotonics/VTS/wiki/Compile-and-run-the-VTS-GUI)
