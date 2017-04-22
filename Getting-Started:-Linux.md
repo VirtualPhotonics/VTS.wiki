@@ -26,7 +26,8 @@ This will create a directory "vts" in your current directory.
   * To execute any application, click on project (e.g. Vts.MonteCarlo.CommandLineApplication) and select "Options".  Under "Run" "General" input any "Parameters" the application (e.g. infile=infile_one_layer_all_detectors).
   * To execute any unit tests (notated by a ending ".Test"), right click and select "Run Item".
 * Using commandline:
-```cd vts
+```
+cd vts
 ./GetMonoLibs.sh
 ./MonoBuild.sh
 ```
