@@ -4,6 +4,7 @@
 sudo apt-get install git
 git config --global user.name "yournamehere"
 git config --global user.email "youremailaddresshere" ```
+
 * An installation of mono and monodevelop.  Unfortunately Ubuntu 16.04 is broken for ASP.NET.  To work around, bring up a terminal window and follow the instructions on the link: 
 * * https://brendaningram.com/article/how-to-fix-monodevelop-on-ubuntu-16-04/  
 * * In case the website goes away, commands are:
