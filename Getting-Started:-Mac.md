@@ -5,7 +5,7 @@
 git --version
 ```
 A window will pop-up asking to install the git developers tools -> click "Install".  Now the command "git --version" should show the version of git installed.
-* An installation of mono.  Download from mono-project.com and install.
+* An installation of mono.  Download from [mono-project.com](http://www.mono-project.com/) and install.
    * To get terminal commandline capabilities for mono, type
 ```
 export PATH=/Library/Frameworks/Mono.framework/Versions/Current/bin/:${PATH}
