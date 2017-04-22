@@ -1,12 +1,10 @@
 ## Prerequisites
-* An installation of git.  To install on El Capitan, download from [git-scm.com](https://www.git-scm.com/) and install. 
-  * Bring up a terminal window and type
+* An installation of git.  To install on El Capitan, download from [git-scm.com](https://www.git-scm.com/) and install.  Bring up a terminal window and type
 ```
 git --version
 ```
 A window will pop-up asking to install the git developers tools -> click "Install".  Now the command "git --version" should show the version of git installed.
-* An installation of mono.  Download from [mono-project.com](http://www.mono-project.com/) and install.
-   * To get terminal commandline capabilities for mono, type
+* An installation of mono.  Download from [mono-project.com](http://www.mono-project.com/) and install.  To get terminal commandline capabilities for mono, type
 ```
 export PATH=/Library/Frameworks/Mono.framework/Versions/Current/bin/:${PATH}
 ```
