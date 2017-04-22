@@ -1,4 +1,3 @@
-<h1>Coding Conventions</h1>
 <p>When contributing to the VTS please follow the coding conventions detailed below. Some of the initial development did not adhere to these guidelines but going forward, this will be the code style and structure.</p>
 <h2>Naming Conventions</h2>
 <h3>Definitions:</h3>
@@ -80,6 +79,6 @@
 </pre>
 </div>
 <h2>Comments</h2>
-<p>There are 2 types of comments in the code, XML comments and regular code comments. We use the XML comments to generate our <a href="http://www.virtualphotonics.org/Pages/Page/Item?slug=vp-documentation">programmer documentation</a>, <a href="/wikipage?title=XML%20Comments&amp;referringTitle=Coding%20Conventions">click here to see a description of the XML Comments</a>.<br /> <br /> The style for the code comments is two slashes // even for multi-line comments. Avoid using /* comments */</p>
+<p>There are 2 types of comments in the code, XML comments and regular code comments. We use the XML comments to generate our <a href="http://www.virtualphotonics.org/SLDocumentation/">programmer documentation</a>, <a href="/Visual-Studio-XML-Comment-Tags">click here to see a description of the XML Comments</a>.<br /> <br /> The style for the code comments is two slashes // even for multi-line comments. Avoid using /* comments */</p>
 <h2>File Organization</h2>
 <p>There should be one public type per source file but this file can contain multiple internal classes. Source files should have the same name as the public class in the file. Directory names should follow the namespace of the class. <br /> <br /> The test projects should mirror the project they are testing in both structure and naming convention. There should be one test per class and it should be named the same as the class being tested and suffixed with the word Tests.<br /> <br /> Example:<br /> <strong>SolverFactory.cs</strong> is the name of the file for the public class SolverFactory<br /> <strong>SolverFactoryTests.cs</strong> is the name of the file containing the tests</p>
