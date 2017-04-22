@@ -18,6 +18,7 @@ Clone the source code from GitHub using the command:
 ```
 git clone https://github.com/VirtualPhotonics/vts.git
 ```
+This will create a directory "vts" in your current directory
 ## Building the Code    
 * Using Monodevelop:
 1. Bring up MonoDevelop and open solution Vts-Mono.sln in vts/src
