@@ -14,6 +14,28 @@ sudo apt-get install monodevelop=5.10.0.871-0xamarin2
 sudo apt-get install monodevelop-nunit
 ```
 ## Getting the Source Code
-Clone the source code from GitHub:
-* Type $ git clone https://github.com/VirtualPhotonics/vts.git
-* 
+Clone the source code from GitHub using the command:
+```git clone https://github.com/VirtualPhotonics/vts.git
+```
+## Building the Code    
+* Using Monodevelop:
+** Bring up MonoDevelop and open solution Vts-Mono.sln in vts/src
+** Right click "Vts-Mono" in left column window and select "Rebuild Vts-Mono".
+** To execute any application, click on project (e.g. Vts.MonteCarlo.CommandLineApplication) and select "Options".  Under "Run" "General" input any "Parameters" the application (e.g. infile=infile_one_layer_all_detectors).
+** To execute any unit tests (notated by a ending ".Test"), right click and select "Run Item".
+* Using commandline:
+```cd vts
+./GetMonoLibs.sh
+./MonoBuild.sh
+```
+** To execute any application, e.g. Monte Carlo CommandLine (MCCL):
+```cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug
+```
+** To generate sample infiles for MCCL
+```
+mono mc.exe geninfiles
+```
+** To run MCCL with sample infile
+``` mono mc.exe infile=infile_one_layer_all_detectors.txt
+```
+
