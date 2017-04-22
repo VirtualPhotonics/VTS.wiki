@@ -15,7 +15,8 @@ sudo apt-get install monodevelop-nunit
 ```
 ## Getting the Source Code
 Clone the source code from GitHub using the command:
-```git clone https://github.com/VirtualPhotonics/vts.git
+```
+git clone https://github.com/VirtualPhotonics/vts.git
 ```
 ## Building the Code    
 * Using Monodevelop:
