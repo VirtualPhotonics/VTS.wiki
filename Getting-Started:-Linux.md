@@ -30,14 +30,14 @@ This will create a directory "vts" in your current directory.
 ./GetMonoLibs.sh
 ./MonoBuild.sh
 ```
-1. To execute any application, e.g. Monte Carlo CommandLine (MCCL):
+  *To execute any application, e.g. Monte Carlo CommandLine (MCCL):
 ```cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug
 ```
-2. To generate sample infiles for MCCL
+  *To generate sample infiles for MCCL
 ```
 mono mc.exe geninfiles
 ```
-3. To run MCCL with sample infile
+  *To run MCCL with sample infile
 ``` mono mc.exe infile=infile_one_layer_all_detectors.txt
 ```
 
