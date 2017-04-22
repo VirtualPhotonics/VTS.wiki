@@ -1,5 +1,5 @@
 ## Prerequisites
-* An installation of git.  To install on El Capitan, download from git-scm.com and install. 
+* An installation of git.  To install on El Capitan, download from [git-scm.com](https://www.git-scm.com/) and install. 
   * Bring up a terminal window and type
 ```
 git --version
