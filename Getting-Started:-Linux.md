@@ -21,10 +21,10 @@ git clone https://github.com/VirtualPhotonics/vts.git
 This will create a directory "vts" in your current directory.
 ## Building the Code    
 * Using Monodevelop:
-...1. Bring up MonoDevelop and open solution Vts-Mono.sln in vts/src
-...2. Right click "Vts-Mono" in left column window and select "Rebuild Vts-Mono".
-...3. To execute any application, click on project (e.g. Vts.MonteCarlo.CommandLineApplication) and select "Options".  Under "Run" "General" input any "Parameters" the application (e.g. infile=infile_one_layer_all_detectors).
-...4. To execute any unit tests (notated by a ending ".Test"), right click and select "Run Item".
+  * Bring up MonoDevelop and open solution Vts-Mono.sln in vts/src
+  * Right click "Vts-Mono" in left column window and select "Rebuild Vts-Mono".
+  * To execute any application, click on project (e.g. Vts.MonteCarlo.CommandLineApplication) and select "Options".  Under "Run" "General" input any "Parameters" the application (e.g. infile=infile_one_layer_all_detectors).
+  * To execute any unit tests (notated by a ending ".Test"), right click and select "Run Item".
 * Using commandline:
 ```cd vts
 ./GetMonoLibs.sh
