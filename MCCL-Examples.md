@@ -51,16 +51,18 @@ __Output Path:__ C:\MonteCarlo\Results<br/>
 __Results Folder Name:__ results
 
 #### Run the simulation specifying one of the txt input files and an output folder
-
-<pre>C:\MonteCarlo\Results> <b>C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath=C:\MonteCarlo\NewResults</b></pre>
+```
+C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath=C:\MonteCarlo\NewResults
+```
 
 __Input File:__ C:\MonteCarlo\Simulation\infile_database.txt with OutputName="results" specified in infile_database.txt<br/>
 __Output Path:__ C:\MonteCarlo\NewResults<br/>
 __Results Folder Name:__ results
 
 #### Run the simulation specifying one of the txt input files:
-
-<pre>C:\MonteCarlo\Results> <b>C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\myinfile.txt paramsweepdelta=mua1,0.01,0.04,0.01</b></pre>
+```
+C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\myinfile.txt paramsweepdelta=mua1,0.01,0.04,0.01
+```
 
 __Input File:__ C:\MonteCarlo\Simulation\myinfile.txt with OutputName="results" specified in myinfile.txt<br/>
 __Output Path:__ C:\MonteCarlo\Results<br/>
@@ -70,8 +72,9 @@ __Results Folder Names:__
 * results_mua1_0.03
 * results_mua1_0.04
 #### Run the simulation specifying one of the txt input files and an output folder
-
-<pre>C:\MonteCarlo\Results> <b>C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath=C:\MonteCarlo\NewResults paramsweepdelta=mua1,0.01,0.04,0.01</b></pre>
+```
+C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath=C:\MonteCarlo\NewResults paramsweepdelta=mua1,0.01,0.04,0.01
+```
 
 __Input File:__ C:\MonteCarlo\Simulation\infile_database.txt with OutputName="results" specified in infile_database.txt<br/>
 __Output Path:__ C:\MonteCarlo\NewResults<br/>
@@ -81,8 +84,9 @@ __Results Folder Names:__
 * results_mua1_0.03
 * results_mua1_0.04
 #### Run the simulation specifying one of the txt input files and an output folder and an output tag
-
-<pre>C:\MonteCarlo\Results> <b>C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath=C:\MonteCarlo\NewResults outname=myResults paramsweepdelta=mua1,0.01,0.04,0.01</b></pre>
+```
+C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath=C:\MonteCarlo\NewResults outname=myResults paramsweepdelta=mua1,0.01,0.04,0.01
+```
 
 __Input File:__ C:\MonteCarlo\Simulation\infile_database.txt<br/>
 __Output Path:__ C:\MonteCarlo\NewResults<br/>
