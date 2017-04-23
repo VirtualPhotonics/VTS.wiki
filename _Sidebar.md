@@ -1,7 +1,7 @@
 ### Getting Started
-* [Linux](/VirtualPhotonics/VTS/wiki/Getting-Started:-Linux)
-* [Mac](/VirtualPhotonics/VTS/wiki/Getting-Started:-Mac)
-* [Windows](/VirtualPhotonics/VTS/wiki/Getting-Started:-Windows)
+* [Linux](/VirtualPhotonics/VTS/wiki/Getting-Started-on-Linux)
+* [Mac](/VirtualPhotonics/VTS/wiki/Getting-Started-on-Mac)
+* [Windows](/VirtualPhotonics/VTS/wiki/Getting-Started-in-Windows)
 ### Software
 * [Latest Release](/VirtualPhotonics/VTS/releases)
 * [Downloads](/VirtualPhotonics/VTS/wiki/Downloads)
