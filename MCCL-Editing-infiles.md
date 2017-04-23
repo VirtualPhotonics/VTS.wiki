@@ -36,8 +36,8 @@ mc.exe infile=infile_two_layer_ROfRhoAndTime.txt
 
 Refer to Monte Carlo Command line Documentation for other options. We have some validation software in place that will hopefully catch if incorrect inputs are specified.
 
-### Viewing the results using matlab
+### Viewing the results using Matlab
 
-After the simulation has executed successfully, you can view the results using matlab. Edit the file 'load_results_script.m' that is part of the download, and modify 'datanames' to be the name of the output folder, 'two_layer_ROfRhoAndTime'. Execute this file in matlab and a 2D plot of reflectance as a function of rho and time will be shown. Note that these are the results of 100 photons.
+After the simulation has executed successfully, you can view the results using Matlab. Edit the file 'load_results_script.m' that is part of the download, and modify 'datanames' to be the name of the output folder, 'two_layer_ROfRhoAndTime'. Execute this file in Matlab and a 2D plot of reflectance as a function of rho and time will be shown. Note that these are the results of 100 photons.
 
-So increase N and run again. The choice of an appropriate 'N' is dependent on the optical properties and thickness of the tissue, and the size of the bins (in this case rho and time). You can check the relative error (standard deviation divided by the mean) of the bin results and increase N so that the relative error is less than 0.05 (MCNP manual recommendation). To do this, set 'Options', 'TallySecondMoment' to true in the input file. Then edit the matlab file 'load_results_script.m' to display 'ROfRhoAndTime.Stdev./ROfRhoAndTime.Mean'.
+So increase N and run again. The choice of an appropriate 'N' is dependent on the optical properties and thickness of the tissue, and the size of the bins (in this case rho and time). You can check the relative error (standard deviation divided by the mean) of the bin results and increase N so that the relative error is less than 0.05 (MCNP manual recommendation). To do this, set 'Options', 'TallySecondMoment' to true in the input file. Then edit the Matlab file 'load_results_script.m' to display 'ROfRhoAndTime.Stdev./ROfRhoAndTime.Mean'.
