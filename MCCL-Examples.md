@@ -50,9 +50,9 @@ __Output Path:__ C:\MonteCarlo\Results<br/>
 __Results Folder Name:__ results
 
 #### Run the simulation specifying one of the txt input files and an output folder
-<pre-wrap>
+<pre-nowrap>
 C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath=C:\MonteCarlo\NewResults
-</pre-wrap>
+</pre-nowrap>
 
 __Input File:__ C:\MonteCarlo\Simulation\infile_database.txt with OutputName="results" specified in infile_database.txt<br/>
 __Output Path:__ C:\MonteCarlo\NewResults<br/>
