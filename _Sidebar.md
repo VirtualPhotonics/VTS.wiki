@@ -1,7 +1,14 @@
-![VP](http://virtualphotonics.org/Themes/VP/Content/Images/logo.png)
-
-![LAMMP](http://www.virtualphotonics.org/Media/Default/HtmlWidget/lammp.png)
-
-![NIBIB](http://www.virtualphotonics.org/Media/Default/HtmlWidget/NIH-NIBIB.png)
-
-![NIGMS](http://www.virtualphotonics.org/Media/Default/HtmlWidget/NIH-NIGMS.png)
+### Getting Started
+* [Linux](/VirtualPhotonics/VTS/wiki/Getting-Started:-Linux)
+* [Mac](/VirtualPhotonics/VTS/wiki/Getting-Started:-Mac)
+* [Windows](/VirtualPhotonics/VTS/wiki/Getting-Started:-Windows)
+### Software
+* [Latest Release](/VirtualPhotonics/VTS/releases)
+* [Downloads](/VirtualPhotonics/VTS/wiki/Downloads)
+### Contributing
+* [Coding Conventions](/VirtualPhotonics/VTS/wiki/Coding-Conventions)
+* [Compile & Run the VTS](https://github.com/VirtualPhotonics/VTS/wiki/Compile-and-run-the-VTS-GUI)
+* [Adding a Forward Solver](/VirtualPhotonics/VTS/wiki/Adding-a-New-Forward-Solver-to-the-VTS)
+### Additional Resources
+* [Without Visual Studio](https://github.com/VirtualPhotonics/VTS/wiki/Without-Visual-Studio)
+* [XML Comments](/VirtualPhotonics/VTS/wiki/Visual-Studio-XML-Comment-Tags)
