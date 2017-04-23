@@ -23,13 +23,13 @@ To run on windows:
 To run on linux:
 * Requirements: Mono 2.10.2 - instructions here
 * Open a command window and set the current directory to the folder of the unzipped files
-* Type: "mono mc.exe infile=infile_one_layer_all_detectors.xml"
+* Type: "mono mc.exe infile=infile_one_layer_all_detectors.txt"
 * Output to the screen will be similar to that shown in figure above will be displayed
 
 ### Viewing the results using MATLAB
 For both windows and linux:
 * Requirements: MATLAB R2011b and higher
-* After running a sample infile, a folder will be created in the current directory. For the infile described above, "infile_one_layer_all_detectors.xml", the folder will be named "one_layer_all_detectors"
+* After running a sample infile, a folder will be created in the current directory. For the infile described above, "infile_one_layer_all_detectors.txt", the folder will be named "one_layer_all_detectors"
 * Bring up MATLAB and edit the script file load_results_script.m. Set "datanames = { ' one_layer_all_detectors' };" (see figure below) and save changes
 * Execute this script by typing "load_results_script" at the MATLAB prompt
 * Plots of the all detector results specified in the infile will come to the screen
