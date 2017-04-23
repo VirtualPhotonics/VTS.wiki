@@ -1,5 +1,6 @@
-## Monte Carlo Command Line Application 2.2.0 Beta
+## Monte Carlo Command Line Application
 
+#### Current version 2.2:
 [MC_v2.2.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_2.2.0/MC_v2.2.0Beta.zip)
 
 ### Release Notes
@@ -19,8 +20,9 @@ The changes in this release include:
 * Correction to the 2nd moment calculation in complex detectors.
 * Correction to standard deviation calculation in Matlab post-processing code.
 
-## VTS MATLAB Package 2.2.0 Beta
+## VTS MATLAB Package
 
+#### Current version 2.2:
 [VTS_MATLAB_v2.2.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_2.2.0/VTS_MATLAB_v2.2.0Beta.zip)
 
 ### Release Notes
