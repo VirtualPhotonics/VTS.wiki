@@ -1,5 +1,4 @@
-# Virtual Photonics Technology Initiative
-
+![LAMMP](/VirtualPhotonics/VTS/wiki/images/GitHubBanner.png)
 View our [project website](http://www.virtualphotonics.org/).
 
 The Virtual Photonics Technology Initiative was established by the Laser Microbeam and Medical Program (LAMMP), an NIH/NIBIB Biotechnology Resource Center at the Beckman Laser Institute and Medical Clinic (http://lammp.bli.uci.edu/) in April 2008.
