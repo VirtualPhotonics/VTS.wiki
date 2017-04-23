@@ -43,18 +43,16 @@ In Simulation place any input files, myinfile.txt.
 ### Possible Inputs
 #### Run the simulation from the Results folder specifying one of the txt input files:
 <pre>
-```
 C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\myinfile.txt
-```
 </pre>
 __Input File:__ C:\MonteCarlo\Simulation\myinfile.txt with OutputName="results" specified in myinfile.txt<br/>
 __Output Path:__ C:\MonteCarlo\Results<br/>
 __Results Folder Name:__ results
 
 #### Run the simulation specifying one of the txt input files and an output folder
-```
+<pre>
 C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath=C:\MonteCarlo\NewResults
-```
+</pre>
 
 __Input File:__ C:\MonteCarlo\Simulation\infile_database.txt with OutputName="results" specified in infile_database.txt<br/>
 __Output Path:__ C:\MonteCarlo\NewResults<br/>
