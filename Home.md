@@ -1,15 +1,19 @@
 # Virtual Photonics Technology Initiative
 
+View our [project website](http://www.virtualphotonics.org/).
+
 The Virtual Photonics Technology Initiative was established by the Laser Microbeam and Medical Program (LAMMP), an NIH/NIBIB Biotechnology Resource Center at the Beckman Laser Institute and Medical Clinic (http://lammp.bli.uci.edu/) in April 2008.
 
-View our [project website](http://www.virtualphotonics.org/).
+![LAMMP](/VirtualPhotonics/VTS/wiki/images/Home_lammp.png)
 
 ## Acknowledgement
 LAMMP Use the following acknowledgement in publications or applications that make use of this open source software or underlying technology and research:
  
 NIBIB"This work was made possible in part by the Laser Microbeam and Medical Program (LAMMP: P41 EB015890-33), an NIH/NIBIB Biotechnology Resource Center."
 
-The Virtual Photonics Technology Initiative has four primary goals:
+![LAMMP](/VirtualPhotonics/VTS/wiki/images/Home_NIH-NIBIB200.png) ![LAMMP](/VirtualPhotonics/VTS/wiki/images/Home_NIH-NIGMS200.png)
+
+### The Virtual Photonics Technology Initiative has four primary goals:
 
 * (a) Design and distribute easy-to-use open-source software tools with graphical-user interfaces that simulate the propagation and distribution of optical radiation in cells and tissues.
 
