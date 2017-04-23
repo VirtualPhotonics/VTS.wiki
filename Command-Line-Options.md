@@ -34,62 +34,58 @@ Create a folder called MonteCarlo with 2 sub-folders “Application” and “Si
 In Simulation place any input files, myinfile.txt.
 
 * MonteCarlo (folder)
- * Application (folder)
- * Simulation (folder)
- * Results (folder)
+   * Application (folder)
+   * Simulation (folder)
+   * Results (folder)
 
 ### Possible Inputs
+#### Run the simulation from the Results folder specifying one of the txt input files:
 
-Run the simulation from the Results folder specifying one of the txt input files:
+`C:\MonteCarlo\Results>`__`C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\myinfile.txt`__
 
-C:\MonteCarlo\Results>C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\myinfile.txt
+__Input File:__ C:\MonteCarlo\Simulation\myinfile.txt with OutputName="results" specified in myinfile.txt<br/>
+__Output Path:__ C:\MonteCarlo\Results<br/>
+__Results Folder Name:__ results
 
-Input File: C:\MonteCarlo\Simulation\myinfile.txt with OutputName="results" specified in myinfile.txt
-Output Path: C:\MonteCarlo\Results
-Results Folder Name: results
+#### Run the simulation specifying one of the txt input files and an output folder
 
-Run the simulation specifying one of the txt input files and an output folder
+`C:\MonteCarlo\Results>`__`C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath= C:\MonteCarlo\NewResults`__
 
-C:\MonteCarlo\Results>C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath= C:\MonteCarlo\NewResults
+__Input File:__ C:\MonteCarlo\Simulation\infile_database.txt with OutputName="results" specified in infile_database.txt<br/>
+__Output Path:__ C:\MonteCarlo\NewResults<br/>
+__Results Folder Name:__ results
 
-Input File: C:\MonteCarlo\Simulation\infile_database.txt with OutputName="results" specified in infile_database.txt
-Output Path: C:\MonteCarlo\NewResults
-Results Folder Name: results
+#### Run the simulation specifying one of the txt input files:
 
-Run the simulation specifying one of the txt input files:
+`C:\MonteCarlo\Results>`__`C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\myinfile.txt paramsweepdelta=mua1,0.01,0.04,0.01`__
 
-C:\MonteCarlo\Results>C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\myinfile.txt paramsweepdelta=mua1,0.01,0.04,0.01
+__Input File:__ C:\MonteCarlo\Simulation\myinfile.txt with OutputName="results" specified in myinfile.txt<br/>
+__Output Path:__ C:\MonteCarlo\Results<br/>
+__Results Folder Names:__
+* results_mua1_0.01
+* results_mua1_0.02
+* results_mua1_0.03
+* results_mua1_0.04
+#### Run the simulation specifying one of the txt input files and an output folder
 
-Input File: C:\MonteCarlo\Simulation\myinfile.txt with OutputName="results" specified in myinfile.txt
-Output Path: C:\MonteCarlo\Results
-Results Folder Names:
+`C:\MonteCarlo\Results>`__`C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath= C:\MonteCarlo\NewResults paramsweepdelta=mua1,0.01,0.04,0.01`__
 
-results_mua1_0.01
-results_mua1_0.02
-results_mua1_0.03
-results_mua1_0.04
-Run the simulation specifying one of the txt input files and an output folder
+__Input File:__ C:\MonteCarlo\Simulation\infile_database.txt with OutputName="results" specified in infile_database.txt<br/>
+__Output Path:__ C:\MonteCarlo\NewResults<br/>
+__Results Folder Names:__
+* results_mua1_0.01
+* results_mua1_0.02
+* results_mua1_0.03
+* results_mua1_0.04
+#### Run the simulation specifying one of the txt input files and an output folder and an output tag
 
-C:\MonteCarlo\Results>C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath= C:\MonteCarlo\NewResults paramsweepdelta=mua1,0.01,0.04,0.01
+`C:\MonteCarlo\Results>`__`C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath= C:\MonteCarlo\NewResults outname=myResults paramsweepdelta=mua1,0.01,0.04,0.01`__
 
-Input File: C:\MonteCarlo\Simulation\infile_database.txt with OutputName="results" specified in infile_database.txt
-Output Path: C:\MonteCarlo\NewResults
-Results Folder Names:
-
-results_mua1_0.01
-results_mua1_0.02
-results_mua1_0.03
-results_mua1_0.04
-Run the simulation specifying one of the txt input files and an output folder and an output tag
-
-C:\MonteCarlo\Results>C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath= C:\MonteCarlo\NewResults outname=myResults paramsweepdelta=mua1,0.01,0.04,0.01
-
-Input File: C:\MonteCarlo\Simulation\infile_database.txt
-Output Path: C:\MonteCarlo\NewResults
-Output tag: myResults
-Results Folder Names:
-
-myResults_mua1_0.01
-myResults_mua1_0.02
-myResults_mua1_0.03
-myResults_mua1_0.04
+__Input File:__ C:\MonteCarlo\Simulation\infile_database.txt<br/>
+__Output Path:__ C:\MonteCarlo\NewResults<br/>
+__Output tag:__ myResults<br/>
+__Results Folder Names:__
+* myResults_mua1_0.01
+* myResults_mua1_0.02
+* myResults_mua1_0.03
+* myResults_mua1_0.04
