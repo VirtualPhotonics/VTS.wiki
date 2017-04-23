@@ -21,7 +21,7 @@ To run on windows:
 <img src="/VirtualPhotonics/VTS/wiki/images/Getting Started MCCL_MCCLexecution.PNG" alt="MCCL Execution" />
 
 To run on linux:
-* Requirements: Mono 2.10.2 - instructions here
+* Requirements: Mono - instructions [here](https://www.howtoinstall.co/en/ubuntu/xenial/mono-complete)
 * Open a command window and set the current directory to the folder of the unzipped files
 * Type: "mono mc.exe infile=infile_one_layer_all_detectors.txt"
 * Output to the screen will be similar to that shown in figure above will be displayed
