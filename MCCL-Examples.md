@@ -6,8 +6,10 @@ __help__ - displays brief description of parameters described below<br/>
 __infile__ - the default is infile.txt in the root of the application, accepts relative and absolute paths<br/>
 __outpath__ - default is the root of the application, accepts relative and absolute paths<br/>
 __outname__ - default is the infile name, this value is appended if there is a parameter sweep<br/>
-__paramsweep__ - takes the sweep parameter name and values in the format __`paramsweep=<SweepParameterType>,Start,Stop,Count`__<br/>
-__paramsweepdelta__ - takes the sweep parameter name and values in the format __`paramsweepdelta=<SweepParameterType>,Start,Stop,Delta`__<br/>
+__paramsweep__ - takes the sweep parameter name and values in the format:<br/>
+__`paramsweep=<SweepParameterType>,Start,Stop,Count`__<br/>
+__paramsweepdelta__ - takes the sweep parameter name and values in the format:<br/>
+__`paramsweepdelta=<SweepParameterType>,Start,Stop,Delta`__<br/>
 __geninfiles__ - generates sample infiles and names them infile_XXX.txt
 
 ### Values for SweepParameterType
@@ -41,7 +43,7 @@ In Simulation place any input files, myinfile.txt.
 ### Possible Inputs
 #### Run the simulation from the Results folder specifying one of the txt input files:
 
-`C:\MonteCarlo\Results>`__`C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\myinfile.txt`__
+<pre>C:\MonteCarlo\Results> <b>C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\myinfile.txt</b></pre>
 
 __Input File:__ C:\MonteCarlo\Simulation\myinfile.txt with OutputName="results" specified in myinfile.txt<br/>
 __Output Path:__ C:\MonteCarlo\Results<br/>
@@ -49,7 +51,7 @@ __Results Folder Name:__ results
 
 #### Run the simulation specifying one of the txt input files and an output folder
 
-`C:\MonteCarlo\Results>`__`C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath= C:\MonteCarlo\NewResults`__
+<pre>C:\MonteCarlo\Results> <b>C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath=C:\MonteCarlo\NewResults</b></pre>
 
 __Input File:__ C:\MonteCarlo\Simulation\infile_database.txt with OutputName="results" specified in infile_database.txt<br/>
 __Output Path:__ C:\MonteCarlo\NewResults<br/>
@@ -57,7 +59,7 @@ __Results Folder Name:__ results
 
 #### Run the simulation specifying one of the txt input files:
 
-`C:\MonteCarlo\Results>`__`C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\myinfile.txt paramsweepdelta=mua1,0.01,0.04,0.01`__
+<pre>C:\MonteCarlo\Results> <b>C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\myinfile.txt paramsweepdelta=mua1,0.01,0.04,0.01</b></pre>
 
 __Input File:__ C:\MonteCarlo\Simulation\myinfile.txt with OutputName="results" specified in myinfile.txt<br/>
 __Output Path:__ C:\MonteCarlo\Results<br/>
@@ -68,7 +70,7 @@ __Results Folder Names:__
 * results_mua1_0.04
 #### Run the simulation specifying one of the txt input files and an output folder
 
-`C:\MonteCarlo\Results>`__`C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath= C:\MonteCarlo\NewResults paramsweepdelta=mua1,0.01,0.04,0.01`__
+<pre>C:\MonteCarlo\Results> <b>C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath=C:\MonteCarlo\NewResults paramsweepdelta=mua1,0.01,0.04,0.01</b></pre>
 
 __Input File:__ C:\MonteCarlo\Simulation\infile_database.txt with OutputName="results" specified in infile_database.txt<br/>
 __Output Path:__ C:\MonteCarlo\NewResults<br/>
@@ -79,7 +81,7 @@ __Results Folder Names:__
 * results_mua1_0.04
 #### Run the simulation specifying one of the txt input files and an output folder and an output tag
 
-`C:\MonteCarlo\Results>`__`C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath= C:\MonteCarlo\NewResults outname=myResults paramsweepdelta=mua1,0.01,0.04,0.01`__
+<pre>C:\MonteCarlo\Results> <b>C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath=C:\MonteCarlo\NewResults outname=myResults paramsweepdelta=mua1,0.01,0.04,0.01</b></pre>
 
 __Input File:__ C:\MonteCarlo\Simulation\infile_database.txt<br/>
 __Output Path:__ C:\MonteCarlo\NewResults<br/>
