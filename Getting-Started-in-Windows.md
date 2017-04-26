@@ -20,5 +20,5 @@ Clone the source code from GitHub:
 ![GitBash](/VirtualPhotonics/VTS/wiki/images/getting-started-bash-clone.png)
 
 * Once the files are cloned, open the solution file in Visual Studio <clone_root>/Vts/src/Vts.sln
-* It is possible to build the solution and run the GUI [without Visual Studio](/VirtualPhotonics/VTS/wiki/Without-Visual-Studio)
 * For intructions on building the software in Visual Studio go to [Compile and run the VTS](/VirtualPhotonics/VTS/wiki/Compile-and-run-the-VTS)
+* It is possible to build the solution and run the GUI [without Visual Studio](/VirtualPhotonics/VTS/wiki/Without-Visual-Studio)
