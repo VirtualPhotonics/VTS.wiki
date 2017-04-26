@@ -18,7 +18,7 @@ To run on windows:
 * This sample infile only specifies 100 photons to be launched so should execute quickly
 * Progress of the simulation should be seen on the screen (percentage complete)
 
-<img src="/VirtualPhotonics/VTS/wiki/images/Getting Started MCCL_MCCLexecution.PNG" alt="MCCL Execution" />
+![MCCL Execution](/VirtualPhotonics/VTS/wiki/images/Getting-Started-MCCL_MCCLexecution.PNG)
 
 To run on linux:
 * Requirements: Mono - instructions [here](https://www.howtoinstall.co/en/ubuntu/xenial/mono-complete)
@@ -34,4 +34,4 @@ For both windows and linux:
 * Execute this script by typing "load_results_script" at the MATLAB prompt
 * Plots of the all detector results specified in the infile will come to the screen
 
-<img src="/VirtualPhotonics/VTS/wiki/images/Getting Started MCCL_editingloadresultsscript.PNG" alt="Load Results Script" />
+![Load Results Script](/VirtualPhotonics/VTS/wiki/images/Getting-Started-MCCL_editingloadresultsscript.PNG)
