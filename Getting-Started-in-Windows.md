@@ -21,4 +21,4 @@ Clone the source code from GitHub:
 
 * Once the files are cloned, open the solution file in Visual Studio <vts_root>/src/Vts.sln
 * It is possible to build the solution and run the GUI [without Visual Studio](/VirtualPhotonics/VTS/wiki/Without-Visual-Studio)
-* For intructions on running the GUI interface go to [Compile and run the VTS GUI](/VirtualPhotonics/VTS/wiki/Compile-and-run-the-VTS-GUI)
+* For intructions on running the GUI interface go to [Compile and run the VTS GUI](/VirtualPhotonics/VTS/wiki/Compile-and-run-the-VTS)
