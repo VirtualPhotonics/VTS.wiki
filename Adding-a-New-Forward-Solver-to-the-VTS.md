@@ -1,4 +1,19 @@
-<p>Bring up the VTS project In Visual Studio<br /> <br /> Browse to the location of the existing forward solvers:<br /> Core/Vts/Modeling/ForwardSolvers/<br /> <br /> In File System:<br /> &hellip;\vts\src\Vts\Modeling\ForwardSolvers\<br /> <br /> Here you will see the the list of all the existing forward solvers<br /> <img title="ForwardSolvers" src="/VirtualPhotonics/VTS/wiki/images/Adding a New Forward Solver_ForwardSolvers.png" alt="ForwardSolvers" /><br /> <br /> To create a new forward solver, in Visual Studio right click on the ForwardSolvers folder and select Add &rarr; Class&hellip;<br /> <img title="AddClass" src="/VirtualPhotonics/VTS/wiki/images/Adding a New Forward Solver_AddClass.png" alt="AddClass" /><br /> <br /> Name the class and click the Add button.<br /> <img title="AddNewItemDialog" src="/VirtualPhotonics/VTS/wiki/images/Adding a New Forward Solver_AddNewItemDialog.png" alt="AddNewItemDialog" /><br /> <br /> Visual Studio will create a class within the Vts.Modeling.ForwardSolvers namespace with the name you gave the file.<br /> </p>
+Bring up the VTS project In Visual Studio<br />
+
+Browse to the location of the existing forward solvers:<br /> 
+Core/Vts/Modeling/ForwardSolvers/<br /> <br /> 
+In File System:<br /> &hellip;\vts\src\Vts\Modeling\ForwardSolvers\ <br /> 
+
+Here you will see the the list of all the existing forward solvers<br />
+![ForwardSolvers](/VirtualPhotonics/VTS/wiki/images/Add-A-Forward-Solver_Forward-Solvers.png)
+
+To create a new forward solver, in Visual Studio right click on the ForwardSolvers folder and select Add &rarr; Class&hellip;<br /> 
+![AddClass](/VirtualPhotonics/VTS/wiki/images/Add-A-Forward-Solver_Add-Class.png)
+
+Name the class and click the Add button.<br /> 
+![Forward Solvers](/VirtualPhotonics/VTS/wiki/images/Add-A-Forward-Solver_Class.png)
+
+Visual Studio will create a class within the Vts.Modeling.ForwardSolvers namespace with the name you gave the file.<br /> </p>
 <div style="color: black; background-color: white;">
 <pre><span style="color: blue;">namespace</span> Vts.Modeling.ForwardSolvers
 {
