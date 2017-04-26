@@ -10,7 +10,7 @@ Proud to use:<br/>
 ## Getting the Source Code
 
 Clone the source code from GitHub:
-* Create a new folder on your machine.
+* Create a new folder on your machine. Or if you are using an existing folder make sure there is no folder named Vts within that folder (This is the name it will use for the Vts repository). 
 * Right-click on the folder and select **Git Bash Here**
 
 ![GitBash](/VirtualPhotonics/VTS/wiki/images/getting-started-bash.png)
@@ -19,6 +19,6 @@ Clone the source code from GitHub:
 
 ![GitBash](/VirtualPhotonics/VTS/wiki/images/getting-started-bash-clone.png)
 
-* Once the files are cloned, open the solution file in Visual Studio <vts_root>/src/Vts.sln
+* Once the files are cloned, open the solution file in Visual Studio <clone_root>/Vts/src/Vts.sln
 * It is possible to build the solution and run the GUI [without Visual Studio](/VirtualPhotonics/VTS/wiki/Without-Visual-Studio)
 * For intructions on running the GUI interface go to [Compile and run the VTS](/VirtualPhotonics/VTS/wiki/Compile-and-run-the-VTS)
