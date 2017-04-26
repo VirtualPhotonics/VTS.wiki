@@ -15,7 +15,7 @@ Clone the source code from GitHub:
 
 ![GitBash](/VirtualPhotonics/VTS/wiki/images/getting-started-bash.png)
 
-* Type $ git clone https://github.com/VirtualPhotonics/VTS.git
+* Type ```git clone https://github.com/VirtualPhotonics/VTS.git```
 
 ![GitBash](/VirtualPhotonics/VTS/wiki/images/getting-started-bash-clone.png)
 
