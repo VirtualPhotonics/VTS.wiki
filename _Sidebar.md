@@ -13,7 +13,7 @@
 * [VTS MATLAB](/VirtualPhotonics/VTS/wiki/VTS-MATLAB)
 ### Contributing
 * [Coding Conventions](/VirtualPhotonics/VTS/wiki/Coding-Conventions)
-* [Compile & Run the VTS](https://github.com/VirtualPhotonics/VTS/wiki/Compile-and-run-the-VTS-GUI)
+* [Compile & Run the VTS](https://github.com/VirtualPhotonics/VTS/wiki/Compile-and-run-the-VTS)
 * [Adding a Forward Solver](/VirtualPhotonics/VTS/wiki/Adding-a-New-Forward-Solver-to-the-VTS)
 ### Additional Resources
 * [Without Visual Studio](https://github.com/VirtualPhotonics/VTS/wiki/Without-Visual-Studio)
