@@ -1,5 +1,5 @@
 Once you have pulled the source code from GitHub, you are ready to bring up the code, compile and run the GUI.
-* Browse to the directory where you cloned the VTS from GitHub and open the solution file in Visual Studio &lt;vts_root&gt;/src/Vts.sln
+* Browse to the directory where you cloned the VTS from GitHub and open the solution file in Visual Studio &lt;clone_root&gt;\Vts\src\Vts.sln
 
 ![Solution Explorer](/VirtualPhotonics/VTS/wiki/images/Compile-and-run-the-VTS_Solution-Explorer.png)
 * If you installed the NuGet package manager, either bring in the required packages or&nbsp;allow the packages to&nbsp;download automaticallly, go to tools, Library Package Manager, Package Manager Settings.
