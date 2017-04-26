@@ -58,4 +58,6 @@ Visual Studio will create a class within the Vts.Modeling.ForwardSolvers namespa
     }
 </pre>
 </div>
-<p><br /> If you compile and run the GUI, you will see your new forward solver added to the list.<br /> <img title="ReallyAwfulForwardSolver" src="/VirtualPhotonics/VTS/wiki/images/Adding a New Forward Solver_ReallyAwfulForwardSolver.png" alt="ReallyAwfulForwardSolver" /></p>
+
+If you compile and run the GUI, you will see your new forward solver added to the list.<br />
+![ReallyAwfulForwardSolver](/VirtualPhotonics/VTS/wiki/images/Add-A-Forward-Solver_Gui.png)
