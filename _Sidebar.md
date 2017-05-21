@@ -3,15 +3,15 @@
 * [Mac](/VirtualPhotonics/VTS/wiki/Getting-Started-on-Mac)
 * [Windows](/VirtualPhotonics/VTS/wiki/Getting-Started-in-Windows)
 ### Software
-* [Latest Release](/VirtualPhotonics/VTS/releases)
 * [Virtual Tissue Simulator](/VirtualPhotonics/VTS/wiki/Virtual-Tissue-Simulator)
-* [Downloads](/VirtualPhotonics/VTS/wiki/Downloads)
 * [MCCL](/VirtualPhotonics/VTS/wiki/MCCL-Getting-Started)
     * [Getting Started](/VirtualPhotonics/VTS/wiki/MCCL-Getting-Started)
     * [Editing infiles](/VirtualPhotonics/VTS/wiki/MCCL-Editing-infiles)
     * [Examples](/VirtualPhotonics/VTS/wiki/MCCL-Examples)
     * [FAQ](/VirtualPhotonics/VTS/wiki/MCCL-FAQ)
 * [VTS MATLAB](/VirtualPhotonics/VTS/wiki/VTS-MATLAB)
+* [Downloads](/VirtualPhotonics/VTS/wiki/Downloads)
+* [Latest Release](/VirtualPhotonics/VTS/releases)
 ### Contributing
 * [Coding Conventions](/VirtualPhotonics/VTS/wiki/Coding-Conventions)
 * [Compile & Run the VTS](https://github.com/VirtualPhotonics/VTS/wiki/Compile-and-run-the-VTS)
