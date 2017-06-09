@@ -1,13 +1,10 @@
 ## Monte Carlo Command Line Application
 
-#### Current Version 2.3:
-[MC_v2.3.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_2.3/MC_v2.3.0Beta.zip)
+#### Current Version 2.3.1:
+[MC_v2.3.1Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_2.3.1/MC_v2.3.1Beta.zip)
 
 ### Release Notes
-* Updating the Vts to use version 3.1 of the Meta.Numerics library.
-* Updating matlab scripts to include plots for perturbation Monte Carlo results of reflectance vs spatial frequency (pMCROfFx).
-* Incorporating the Monte Carlo Post-Processor (MCPP) into this download.  The zip file now includes the MCPP executable and sample infiles.
-* MCPP: Adding sample Detectors in the input provider code which provides more examples of post-processor detectors in the infile.
+* Added detector for transmittance as a function of spatial frequency TOfFx.
 
 For a list of capabilities and details about the implementation go to the Conventional Monte Carlo page on our [Education](http://www.bli.uci.edu/vp/wiki/index.php/Education) site.
 
@@ -20,9 +17,6 @@ On Linux and Mac: Mono 4.2 - download [here](http://www.mono-project.com/downloa
 Useful Tools:
 JSON Editor online - for editing the JSON input files, visit [www.jsoneditoronline.org](http://www.jsoneditoronline.org)
 
-The changes in this release include:
-* Updating the Vts to use version 3.1 of the Meta.Numerics library.
-
 ## VTS MATLAB Package 
 
 #### Current Version 2.3:
@@ -30,9 +24,7 @@ The changes in this release include:
 
 ### Release Notes
 
-The changes in this release include:
-* Updating the Vts to use version 3.1 of the Meta.Numerics library.
-* Added code in vts_solver_demo.m and VtsSolvers.m to plot fluence in cylindrical coordinates for a two layer tissue model (FluenceOfRhoAndZTwoLayer).    The fluence is determined using a SDA solution for two layer tissues.
+* Added detector for transmittance as a function of spatial frequency TOfFx and an example in vts_mc_demo.m that runs a simulation with this detector and plots the results.
 
 This release contains sample scripts for the following:
 * using MATLAB to call the solvers in the VTS Libraries.
