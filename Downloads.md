@@ -4,6 +4,7 @@
 [MC_v2.3.1Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_2.3.1/MC_v2.3.1Beta.zip)
 
 ### Release Notes
+
 * Added detector for transmittance as a function of spatial frequency TOfFx.
 
 For a list of capabilities and details about the implementation go to the Conventional Monte Carlo page on our [Education](http://www.bli.uci.edu/vp/wiki/index.php/Education) site.
@@ -19,8 +20,8 @@ JSON Editor online - for editing the JSON input files, visit [www.jsoneditoronli
 
 ## VTS MATLAB Package 
 
-#### Current Version 2.3:
-[VTS_MATLAB_v2.3.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_2.3/VTS_MATLAB_v2.3.0Beta.zip)
+#### Current Version 2.3.1:
+[VTS_MATLAB_v2.3.1Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_2.3.1/VTS_MATLAB_v2.3.1Beta.zip)
 
 ### Release Notes
 
