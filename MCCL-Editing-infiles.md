@@ -1,6 +1,6 @@
 # Editing Monte Carlo Command Line infiles
 
-The Monte Carlo Command Line Application download (see Downloads tab above) comes bundled with sample input files, infile_xxx.txt, where 'xxx' describes the tissue and detector(s) specified (the source is a collimated point source). These files might not contain the particular source, tissue and detector(s) combination you are interested in, so this page describes how to edit an txt infile for your particular need.
+The Monte Carlo Command Line Application download (see Downloads link on right hand side panel) comes bundled with sample input files, infile_xxx.txt, where 'xxx' describes the tissue and detector(s) specified (the source is a collimated point source). These files might not contain the particular source, tissue and detector(s) combination you are interested in, so this page describes how to edit an txt infile for your particular need.
 
 ## Editing the txt file
 
