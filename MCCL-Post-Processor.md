@@ -10,7 +10,7 @@ More information about these items is described below.  The MCCL download includ
 
 The main advantage of using MCPP is to generate detector results quickly once an initial baseline simulation has been executed.  If the source and tissue definitions are fixed in your model, then a large number of photons can be simulated and pertinent information for each photon (e.g. path lengths and number of collisions within each tissue region) can be stored in a database.  Then the MCPP can read the database and generate detector results very efficiently at a computational cost much less than the time of the baseline simulation. 
 
-This would be useful, for example, when you'd like to generate detector results and are unsure where to place your detectors spatially and/or angularly.  After running the baseline simulation, you can run the MCPP and specify detector inputs with various spatial, angular or temporal bin sizes and determine which specifications provide the smallest error.
+This would be useful, for example, when you'd like to generate detector results and are unsure where to place your detectors spatially, angularly or temporally.  After running the baseline simulation, you can run the MCPP and specify detector inputs with various spatial, angular or temporal bin sizes and determine which specifications provide the smallest error.
 
 To generate the database:
 1. Copy the sample MCCL infile "infile_two_layer_ROfRho_with_db.txt" to a file name of your choice.  This will save your edits in case you happen to run geninfiles again and overwrite the file. This infile provides a template of how to generate the baseline database.  
@@ -25,4 +25,4 @@ To post-process the information in the database:
 
 ## Using MCPP to vary mua values in any tissue region
 
-One of the more powerful capabilities of the MCPP is to provide detector results for tissue definitions with varying mua values.  Generating a baseline simulation with 
+One of the more powerful capabilities of the MCPP is to provide detector results for tissue definitions with varying mua values.  To run the baseline simulation the infile "Options" specification of "AbsorptionWeightingType" **must** be set to "Continuous".
