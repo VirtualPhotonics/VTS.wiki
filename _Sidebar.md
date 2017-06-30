@@ -9,7 +9,7 @@
     * [Editing infiles](/VirtualPhotonics/VTS/wiki/MCCL-Editing-infiles)
     * [Examples](/VirtualPhotonics/VTS/wiki/MCCL-Examples)
     * [FAQ](/VirtualPhotonics/VTS/wiki/MCCL-FAQ)
-    * [Post-Processor] (/VirtualPhotonics/VTS/wiki/MCCL-Post-Processor)
+    * [Post Processor](/VirtualPhotonics/VTS/wiki/MCCL-Post-Processor)
 * [VTS MATLAB](/VirtualPhotonics/VTS/wiki/VTS-MATLAB)
 * [Downloads](/VirtualPhotonics/VTS/wiki/Downloads)
 * [Latest Release](/VirtualPhotonics/VTS/releases)
