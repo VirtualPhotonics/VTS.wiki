@@ -4,6 +4,7 @@ The Monte Carlo Post-Processor (MCPP) comes bundled with the Monte Carlo Command
 1. when you would like to change detector bin sizes and regenerate the results,
 2. to generate results for various mua values in the tissue using Beer's law, and
 3. to run perturbation Monte Carlo.
+
 More information about these items is described below.  The MCCL download includes MCPP sample input files, infile_PostProcessor_xxx.txt. 
 
 ## General MCPP Description
