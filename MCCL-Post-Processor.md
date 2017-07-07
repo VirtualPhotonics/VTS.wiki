@@ -15,7 +15,7 @@ This would be useful, for example, when you'd like to generate detector results 
 
 To generate the database:
 1. Copy the sample MCCL infile "infile_two_layer_ROfRho_with_db.txt" to a file name of your choice.  This will save your edits in case you happen to run geninfiles again and overwrite the file. This infile provides a template of how to generate the baseline database.  
-2. Edit the new infile.  In the "Options" section of the infile, under "Databases", a "DiffuseReflectance" database is shown.  The "DiffuseReflectance" option is specified if diffuse reflectance type detectors are needed (for diffuse transmittance detectors "DiffuseTransmittance" would be used, for specular reflectance "SpecularReflectance" would be used). Add any reflectance detectors as you would normally (see "Editing infile" on right side panel for more information).
+2. Edit the new infile.  In the "Options" section of the infile, under "Databases", a "DiffuseReflectance" database is shown.  The "DiffuseReflectance" option is specified if diffuse reflectance type detectors are needed (for diffuse transmittance detectors "DiffuseTransmittance" would be used, for specular reflectance "SpecularReflectance" would be used). Add any reflectance detectors as you would normally (see "Editing infiles" on right side panel for more information).
 3. Run MCCL with this infile (e.g. type "mc infile=infile_two_layer_ROfRho_with_db.txt").  A folder is created named "two_layer_ROfRho_with_db" and within this folder a database "DiffuseReflectanceDatabase" and information file "DiffuseReflectanceDatabase.txt" are created.  
 
 To post-process the information in the database:
@@ -34,7 +34,7 @@ To generate the database:
 
 To post-process the information in the database:
 1. Use the sample MCPP infile "infile_PostProcessor_pMC_ROfRhoAndTime.txt" as a template.  Edit the "InputFolder" and "DatabaseSimulationInputFilename" to match the MCCL output folder.
-2. Edit the "DetectorInputs" and specify the "PerturbedOps" for the tissue (e.g. the second set of optical properties listed if the system is defined as air-tissue-air) to identical to the baseline MCCL infile **except** modify "Mua" to the value of interest.  Within this same section specify "PerturbedRegionsIndices" to the tissue regions that have the modified "Mua" values.  Note that if a multi-region tissue is specified, any of the tissue regions can have varying mua values. 
+2. Edit the "DetectorInputs" and specify the "PerturbedOps" for the tissue (e.g. the second set of optical properties listed if the system is defined as air-tissue-air) to identical to the baseline MCCL infile **except** modify "Mua" to the value of interest.  Within this same section specify "PerturbedRegionsIndices" to the tissue regions that have the modified "Mua" values.  The "PerturbedRegionsIndices" is based on a 0 index count.  For example, if the tissue is defined as air-tissue-air, the tissue region index is 1.  Note that if a multi-region tissue is specified, any of the tissue regions can have varying mua values. 
 3. Similar to that described above, edit the Matlab script "load_results_script.m" and modify "datanames" and run it using Matlab.  A plot of your results should be displayed.
 
 ## Using MCPP for perturbation Monte Carlo (pMC) results
