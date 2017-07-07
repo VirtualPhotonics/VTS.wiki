@@ -20,7 +20,8 @@ To generate the database:
 
 To post-process the information in the database:
 1. Run the option "geninfiles" using the MCPP, e.g. type:
-```mc_post geninfiles
+```
+mc_post geninfiles
 ```
 This will generate sample MCPP infiles.
 2. Copy the sample infile "infile_PostProcessor_ROfRho.txt" to a name of your choice, e.g. "infile_PostProcessor_ROfRho_with_db.txt".  This will save your edits in case you happen to run geninfiles again and overwrite the file.  Edit the new infile and specify the "InputFolder" to be "two_layer_ROfRho_with_db" and "DatabaseSimulationInputFilename" to be "two_layer_ROfRho_with_db" which specifies the folder the database from MCCL is stored.  You can also edit the "OutputName" to specify the name of the folder the output results will be place.  Also edit the "DetectorInputs" section specifying the detectors of interest.
