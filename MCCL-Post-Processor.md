@@ -1,6 +1,6 @@
 # Monte Carlo Post-Processor (MCPP)
 
-The Monte Carlo Post-Processor (MCPP) comes bundled with the Monte Carlo Command Line Application (MCCL) download (see Downloads link on right hand panel).  The MCPP is used to post-process a baseline MCCL simulation and generate results quickly without running another simulation.  Pertinent information for each photon from the baseline simulation is stored in a database then retrieved by the MCPP to provide detector results. The MCPP is useful:
+The Monte Carlo Post-Processor (MCPP) comes bundled with the Monte Carlo Command Line Application (MCCL) download (see [Downloads](https://github.com/VirtualPhotonics/VTS/wiki/Downloads) link on right hand panel).  The MCPP is used to post-process a baseline MCCL simulation and generate results quickly without running another simulation.  Pertinent information for each photon from the baseline simulation is stored in a database then retrieved by the MCPP to provide detector results. The MCPP is useful:
 1. when you would like to change detector bin sizes and regenerate the results,
 2. to generate results for various mua values in the tissue using Beer's law, and
 3. to run perturbation Monte Carlo.
@@ -15,7 +15,7 @@ This would be useful, for example, when you'd like to generate detector results 
 
 To generate the database:
 1. Copy the sample MCCL infile "infile_two_layer_ROfRho_with_db.txt" to a file name of your choice.  This will save your edits in case you happen to run geninfiles again and overwrite the file. This infile provides a template of how to generate the baseline database.  
-2. Edit the new infile.  In the "Options" section of the infile, under "Databases", a "DiffuseReflectance" database is shown.  The "DiffuseReflectance" option is specified if diffuse reflectance type detectors are needed (for diffuse transmittance detectors "DiffuseTransmittance" would be used, for specular reflectance "SpecularReflectance" would be used). Add any reflectance detectors as you would normally (see "Editing infiles" on right side panel for more information).
+2. Edit the new infile.  In the "Options" section of the infile, under "Databases", a "DiffuseReflectance" database is shown.  The "DiffuseReflectance" option is specified if diffuse reflectance type detectors are needed (for diffuse transmittance detectors "DiffuseTransmittance" would be used, for specular reflectance "SpecularReflectance" would be used). Add any reflectance detectors as you would normally (see [Editing infiles](https://github.com/VirtualPhotonics/VTS/wiki/MCCL-Editing-infiles) on right side panel for more information).
 3. Run MCCL with this infile (e.g. type "mc infile=infile_two_layer_ROfRho_with_db.txt").  A folder is created named "two_layer_ROfRho_with_db" and within this folder a database "DiffuseReflectanceDatabase" and information file "DiffuseReflectanceDatabase.txt" are created.  
 
 To post-process the information in the database:
