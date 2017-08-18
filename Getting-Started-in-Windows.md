@@ -30,4 +30,4 @@ Clone branch code from GitHub:
 
 Build the Monte Carlo Command Line (MCCL) and the VTS Matlab packages:
 
-* In File Explorer, navigate to the vts folder.  Right click BuildTextRelease.bat->Run as administrator.  This will build the source code and run unit tests.  The unit tests use Matlab and Silverlight.  If these are not installed on your computer, the batch file will continue (some warning windows might appear).  Two zip files will be created in vts/build: 1) MC_vxx.zip and (MCCL) 2) VTS_MATLAB_vxx.zip (VTS Matlab).
+* In File Explorer, navigate to the vts folder.  Right click BuildTextRelease.bat->Run as administrator.  This will build the source code and run unit tests.  The unit tests use Matlab and Silverlight.  If these are not installed on your computer, the batch file will continue (some warning windows might appear).  Two zip files will be created in the root of the ../vts/build/ folder: 1) MC_vxx.zip and (MCCL) 2) VTS_MATLAB_vxx.zip (VTS Matlab).
