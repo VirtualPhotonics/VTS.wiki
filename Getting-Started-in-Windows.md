@@ -27,3 +27,7 @@ Clone branch code from GitHub:
 
 * Type ```git clone -b branchName --single-branch https://github.com/VirtualPhotonics/VTS.git```
 * This will clone only the branch.  Periodically the master trunk is merged into each of our branches, however, note that updates to the master trunk will not appear in the branch until this merge occurs.
+
+Build the Monte Carlo Command Line (MCCL) and the VTS Matlab packages:
+
+* In File Explorer, navigate to the vts folder.  Right click BuildTextRelease.bat->Run as administrator.  This will build the source code and run unit tests.  The unit tests use Matlab and Silverlight.  If these are not installed on your computer, the batch file will continue (some warning windows might appear).  Two zip files will be created in vts/build: 1) MC_vxx.zip and (MCCL) 2) VTS_MATLAB_vxx.zip (VTS Matlab).
