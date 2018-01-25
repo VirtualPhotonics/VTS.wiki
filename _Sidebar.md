@@ -13,6 +13,7 @@
     * [Post Processor](/VirtualPhotonics/VTS/wiki/MCCL-Post-Processor)
     * [FAQ](/VirtualPhotonics/VTS/wiki/MCCL-FAQ)
 * [VTS MATLAB](/VirtualPhotonics/VTS/wiki/VTS-MATLAB)
+* [WPF Application](/VirtualPhotonics/Vts.Gui.Wpf/wiki)
 * [Downloads](/VirtualPhotonics/VTS/wiki/Downloads)
 * [Latest Release](/VirtualPhotonics/VTS/releases)
 ### Contributing
