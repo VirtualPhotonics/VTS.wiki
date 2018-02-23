@@ -1,6 +1,7 @@
 ## Prerequisites
 * An installation of git.  To install on Ubuntu 16.04, bring up a terminal window and type:
-```sudo apt-get update
+```
+sudo apt-get update
 sudo apt-get install git
 git config --global user.name "yournamehere"
 git config --global user.email "youremailaddresshere" 
