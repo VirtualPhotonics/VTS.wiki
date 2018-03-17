@@ -26,6 +26,7 @@ This will create a directory "vts" in your current directory.
 ## Building the Code    
 * Using Monodevelop:
   * Bring up MonoDevelop and open solution Vts-Mono.sln in vts/src
+  * In Edit->Preferences->Projects->Build, check "build with MSBuild instead of xbuild"
   * Right click "Vts-Mono" in left column window and select "Rebuild Vts-Mono".
   * To execute any application, click on project (e.g. Vts.MonteCarlo.CommandLineApplication) and select "Options".  Under "Run" "General" input any "Parameters" the application (e.g. infile=infile_one_layer_all_detectors.txt).
   * To execute any unit tests (notated by a ending ".Test"), right click and select "Run Item".
