@@ -2,7 +2,7 @@
 * We assume you have Git installed locally (https://git-scm.com/) or any application like SourceTree (https://www.sourcetreeapp.com) for visualizing Git repositories.
 * Create a GitHub account if you would like to contribute to the project, click Sign up at the top of this page.
 * The main solution **Vts.sln** contains a .NET Standard 2.0 project so you will need Visual Studio 2017 and all the latest updates and service packs. If .NET Standard 2.0 is still not recognized install the [.NET Core 2.0 SDK](https://www.microsoft.com/net/download/windows)
-* If you have an older version of Visual Studio we have a solution file that will omit the .NET Standard and .NET Core projects (**Vts-VS2010-2015-Compatible.sln**)
+* If you have an older version of Visual Studio there is a solution file that will omit the .NET Standard and .NET Core projects (**Vts-VS2010-2015-Compatible.sln**)
 
 ## Additional Resources
 Proud to use:<br/>
