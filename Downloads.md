@@ -1,11 +1,11 @@
 ## Monte Carlo Command Line Application
 
-#### Current Version 2.5.0:
-[MC_v2.5.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_2.5/MC_v2.5.0Beta.zip)
+#### Current Version 3.0:
+[MC_v3.0.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_3.0/MC_v3.0.0Beta.zip)
 
 ### Release Notes
 
-* Added validation check that R(fx) detectors are not defined when the infile also defines a non-layered tissue (for example, SingleEllipsoidTissue or SingleVoxelTissue).  Added unit tests to test validation code.
+* Updated all the dependencies in the Vts library
 
 For a list of capabilities and details about the implementation go to the Conventional Monte Carlo page on our [Education](http://www.bli.uci.edu/vp/wiki/index.php/Education) site.
 
@@ -20,12 +20,14 @@ JSON Editor online - for editing the JSON input files, visit [www.jsoneditoronli
 
 ## VTS MATLAB Package 
 
-#### Current Version 2.5.0:
-[VTS_MATLAB_v2.5.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_2.5/VTS_MATLAB_v2.5.0Beta.zip)
+#### Current Version 3.0:
+[VTS_MATLAB_v3.0.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_3.0/VTS_MATLAB_v3.0.0Beta.zip)
 
 ### Release Notes
 
-* Added validation check that R(fx) detectors are not defined when the infile also defines a non-layered tissue (for example, SingleEllipsoidTissue or SingleVoxelTissue).  Added unit tests to test validation code. 
+*  In vts_mc_demo.m the pMC results were not correct when the number of tissue layers was greater than 1.  This is because the property PerturbedRegions should be PerturbedRegionsIndices.
+* Added an example for R(fx) result to vts_mc_demo.m
+* Updated all the dependencies in the Vts library
 
 This release contains sample scripts for the following:
 * using MATLAB to call the solvers in the VTS Libraries.
