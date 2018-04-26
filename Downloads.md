@@ -5,6 +5,7 @@
 
 ### Release Notes
 
+* Modified all unit tests so that they delete any files or folders that are created during the test.
 * Updated all the dependencies in the Vts library
 
 For a list of capabilities and details about the implementation go to the Conventional Monte Carlo page on our [Education](http://www.bli.uci.edu/vp/wiki/index.php/Education) site.
