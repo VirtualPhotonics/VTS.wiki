@@ -11,5 +11,5 @@ The [Silverlight GUI](https://github.com/VirtualPhotonics/Vts.Silverlight/wiki) 
 * In the Vts.Gui.Wpf project, remove the reference to Vts (this it the NuGet reference) and add in a project reference:
     * Click "Add Reference..." and then select Projects, click the checkbox next to Vts.Desktop
 * Rebuild the solution.
-* Set Vts.Gui.Wpf as the startup project, right click and select "Set as StartUp Project".
+* To set Vts.Gui.Wpf as the startup project, right click and select "Set as StartUp Project".
 * Either hit CTRL + F5 or go to "Debug" > "Start Without Debugging"
