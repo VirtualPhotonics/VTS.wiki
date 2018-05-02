@@ -24,7 +24,6 @@ namespace Vts.Modeling.ForwardSolvers
 ```
 Inherit from the ForwardSolverBase class. <br /> 
 Type a : after the name of the class and a list of options should appear, select ForwardSolverBase.<br />
-To automatically implement the class, after typing or selecting ForwardSolverBase click CTRL + . or highlight the smart tag to the bottom left of the name and select "Implement abstract class 'ForwardSolverBase'.<br />
 ```c#
     public class ReallyAwfulForwardSolver : ForwardSolverBase
     {
