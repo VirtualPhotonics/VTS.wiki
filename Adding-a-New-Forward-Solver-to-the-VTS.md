@@ -61,4 +61,4 @@ In File System:<br /> &hellip;\vts\src\Vts\Common\Enums.cs<br />
 ```
 
 To see your new forward solver in the WPF GUI, [include the Vts.Gui.Wpf project in the Vts Solution](/VirtualPhotonics/VTS/wiki/Including-the-WPF-Application-in-the-Vts-Solution). If you compile and run the GUI, you will see your new forward solver added to the list.<br />
-![ReallyAwfulForwardSolver](/VirtualPhotonics/VTS/wiki/images/Add-A-Forward-Solver_Gui.png)
+![ReallyAwfulForwardSolver](/VirtualPhotonics/VTS/wiki/images/Add-A-Forward-Solver_WPF.png)
