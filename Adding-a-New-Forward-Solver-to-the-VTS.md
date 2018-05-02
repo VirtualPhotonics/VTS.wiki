@@ -28,7 +28,7 @@ To automatically implement the class, after typing or selecting ForwardSolverBas
 ```c#
     public class ReallyAwfulForwardSolver : ForwardSolverBase
     {
-        public override double RofRho(OpticalProperties op, double rho)
+        public override double ROfRho(OpticalProperties op, double rho)
         {
             throw new NotImplementedException();
         }
@@ -37,7 +37,7 @@ To automatically implement the class, after typing or selecting ForwardSolverBas
 ```
 Remove the line of code that throws a not implemented exception and replace it with your Forward Solver code<br />
 ```c#
-        public override double RofRho(OpticalProperties op, double rho)
+        public override double ROfRho(OpticalProperties op, double rho)
         {
             return 0.01 * (op.Musp * op.Mua * rho);
         }
