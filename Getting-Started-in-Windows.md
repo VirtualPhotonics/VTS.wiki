@@ -4,9 +4,9 @@
 * The main solution **Vts.sln** contains a .NET Standard 2.0 project so you will need Visual Studio 2017 and all the latest updates and service packs. If .NET Standard 2.0 is still not recognized install the [.NET Core 2.0 SDK](https://www.microsoft.com/net/download/windows)
 * If you have an older version of Visual Studio there is a solution file that will omit the .NET Standard and .NET Core projects (**Vts-VS2010-2015-Compatible.sln**)
 * The solution requires the .NET Framework 2.6.1 if you do not have a version of Visual Studio including this framework or to build without Visual Studio, download the following:
-  * [.NET 4.6 Framework](https://www.microsoft.com/en-us/download/details.aspx?id=48130)
+  * [.NET 4.6.1 Framework](https://www.microsoft.com/en-us/download/details.aspx?id=49981)
   * [Microsoft Build Tools 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48159)
-  * [.NET Framework 4.6 targeting Pack](https://www.microsoft.com/en-us/download/details.aspx?id=48136)
+  * [.NET Framework 4.6.1 targeting Pack](https://www.microsoft.com/en-us/download/details.aspx?id=49978)
 
 ## Additional Resources
 Proud to use:<br/>
