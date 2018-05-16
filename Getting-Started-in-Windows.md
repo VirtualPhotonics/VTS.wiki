@@ -5,7 +5,8 @@
 * If you have an older version of Visual Studio there is a solution file that will omit the .NET Standard and .NET Core projects (**Vts-VS2010-2015-Compatible.sln**)
 * The solution requires the .NET Framework 2.6.1 if you do not have a version of Visual Studio including this framework or to build without Visual Studio, download the following:
   * [.NET 4.6.1 Framework](https://www.microsoft.com/en-us/download/details.aspx?id=49981)
-  * [Microsoft Build Tools 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48159)
+  * [Microsoft Build Tools 2017](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=15)
+    **OR** [Microsoft Build Tools 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48159)
   * [.NET Framework 4.6.1 targeting Pack](https://www.microsoft.com/en-us/download/details.aspx?id=49978)
 
 ## Additional Resources
