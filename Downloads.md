@@ -36,3 +36,16 @@ These files will only work for MATLAB on Windows.
 **Requirements:** 
 * On Windows: .NET Framework 4.6.1 - download [here](https://www.microsoft.com/en-us/download/details.aspx?id=4998) 
 * MATLAB (R2011b and higher)
+
+## Virtual Tissue Simulator (VTS) WPF Application
+
+#### Current Version 2.0:
+[Vts.Gui.Wpf.Installer.msi](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/releases/download/Version_2.0/Vts.Gui.Wpf.Installer.msi)
+
+### Release Notes
+* Updated the .NET Framework to v4.6.1
+
+The functionality of this Desktop application mirrors that of our [Silverlight](http://www.virtualphotonics.org/software-silverlight-gui) application.
+
+**Requirements:** 
+* On Windows: .NET Framework 4.6.1 - download [here](https://www.microsoft.com/en-us/download/details.aspx?id=4998)
