@@ -6,6 +6,7 @@
 ### Release Notes
 
 * Updated the .NET Framework to v4.6.1
+* Updated all the dependencies in the Vts library
 
 For a list of capabilities and details about the implementation go to the Conventional Monte Carlo page on our [Education](http://www.bli.uci.edu/vp/wiki/index.php/Education) site.
 
@@ -26,6 +27,7 @@ JSON Editor online - for editing the JSON input files, visit [www.jsoneditoronli
 ### Release Notes
 
 * Updated the .NET Framework to v4.6.1
+* Updated all the dependencies in the Vts library
 
 This release contains sample scripts for the following:
 * using MATLAB to call the solvers in the VTS Libraries.
@@ -44,6 +46,7 @@ These files will only work for MATLAB on Windows.
 
 ### Release Notes
 * Updated the .NET Framework to v4.6.1
+* Updated all the dependencies in the WPF Application
 
 The functionality of this Desktop application mirrors that of our [Silverlight](http://www.virtualphotonics.org/software-silverlight-gui) application.
 
