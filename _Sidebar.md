@@ -14,8 +14,8 @@
     * [FAQ](/VirtualPhotonics/VTS/wiki/MCCL-FAQ)
 * [VTS MATLAB](/VirtualPhotonics/VTS/wiki/VTS-MATLAB)
 * [WPF Application](/VirtualPhotonics/Vts.Gui.Wpf/wiki)
-* [Downloads](/VirtualPhotonics/VTS/wiki/Downloads)
-* [Latest Release](/VirtualPhotonics/VTS/releases)
+* [Latest Downloads](/VirtualPhotonics/VTS/wiki/Downloads)
+* [Releases](/VirtualPhotonics/VTS/releases)
 ### Contributing
 * [Coding Conventions](/VirtualPhotonics/VTS/wiki/Coding-Conventions)
 * [Compile & Run the VTS](https://github.com/VirtualPhotonics/VTS/wiki/Compile-and-run-the-VTS)
