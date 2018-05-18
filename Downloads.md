@@ -34,5 +34,5 @@ This release contains sample scripts for the following:
 These files will only work for MATLAB on Windows.
 
 **Requirements:** 
-* On Windows: .NET Framework 4.6.1 - download [here](https://www.microsoft.com/en-us/download/details.aspx?id=4998* 
+* On Windows: .NET Framework 4.6.1 - download [here](https://www.microsoft.com/en-us/download/details.aspx?id=4998) 
 * MATLAB (R2011b and higher)
