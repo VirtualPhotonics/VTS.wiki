@@ -1,12 +1,13 @@
 ## Monte Carlo Command Line Application
 
-#### Current Version 4.0:
-[MC_v4.0.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.0/MC_v4.0.0Beta.zip)
+#### Current Version 4.3:
+[MC_v4.3.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.3/MC_v4.3.0Beta.zip)
 
 ### Release Notes
 
-* Updated the .NET Framework to v4.6.1
-* Updated all the dependencies in the Vts library
+* Corrected a bug found in the VTS library: TallyCount was getting incremented inside the fx loop so resulted in (number of Fx) x (actual TallyCount) in the detector output file.  Moved the increment outside the fx loop.  No unit tests can be added to test for this due to the nature of SimulationOutput and not exposing TallyCount.
+* Added TallyCount to all detectors in SimulationOutput and added unit tests to verify TallyCount determined correctly.  Found and fixed an error for TallyCount increment in TOfFx and Flu(X,Y,Z,w).
+* Updated dependencies in the Vts library
 
 For a list of capabilities and details about the implementation go to the Conventional Monte Carlo page on our [Education](http://www.bli.uci.edu/vp/wiki/index.php/Education) site.
 
@@ -21,13 +22,15 @@ JSON Editor online - for editing the JSON input files, visit [www.jsoneditoronli
 
 ## VTS MATLAB Package 
 
-#### Current Version 4.0:
-[VTS_MATLAB_v4.0.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.0/VTS_MATLAB_v4.0.0Beta.zip)
+#### Current Version 4.3:
+[VTS_MATLAB_v4.3.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.3/VTS_MATLAB_v4.3.0Beta.zip)
 
 ### Release Notes
 
-* Updated the .NET Framework to v4.6.1
-* Updated all the dependencies in the Vts library
+* Changed the colormap to jet for the MATLAB figures
+* Corrected a bug found in the VTS library: TallyCount was getting incremented inside the fx loop so resulted in (number of Fx) x (actual TallyCount) in the detector output file.  Moved the increment outside the fx loop.  No unit tests can be added to test for this due to the nature of SimulationOutput and not exposing TallyCount.
+* Added TallyCount to all detectors in SimulationOutput and added unit tests to verify TallyCount determined correctly.  Found and fixed an error for TallyCount increment in TOfFx and Flu(X,Y,Z,w).
+* Updated dependencies in the Vts library
 
 This release contains sample scripts for the following:
 * using MATLAB to call the solvers in the VTS Libraries.
@@ -41,12 +44,15 @@ These files will only work for MATLAB on Windows.
 
 ## Virtual Tissue Simulator (VTS) WPF Application
 
-#### Current Version 2.0:
-[Vts.Gui.Wpf.Installer.msi](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/releases/download/Version_2.0/Vts.Gui.Wpf.Installer.msi)
+#### Current Version: Version 2.2
+[Vts.Gui.Wpf.Installer.msi](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/releases/download/Version_2.2/Vts.Gui.Wpf.Installer.msi)
 
 ### Release Notes
-* Updated the .NET Framework to v4.6.1
-* Updated all the dependencies in the WPF Application
+* Updated the OxyPlot colors to remove the ones that were too similar.
+* Fixed a crash bug with the DoubleToStringConverter.
+* Fixed the height of the information textbox to allow it to fix on the screen at larger resolutions.
+* On the Inverse Panel: modified Levenberg-Marquardt method used for inversions to be constrained instead of unconstrained.  This modification was done because the distributed point source inverse solver obtained negative optical properties during the inversion process.
+* Fixed some padding and spacing issues with the buttons.
 
 The functionality of this Desktop application mirrors that of our [Silverlight](http://www.virtualphotonics.org/software-silverlight-gui) application.
 
