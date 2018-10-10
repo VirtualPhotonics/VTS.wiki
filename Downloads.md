@@ -6,7 +6,6 @@
 ### Release Notes
 
 * Updated the NuGet packages and removed unused packages.
-* Basic Monte Carlo solver did not calculate reflectance results across wavelength correctly.  For ROfRho and ROfFx the RatRho/FxMC arrays needed to be cleared inside the loop over OPs because they are created by a cumulative sum in those methods.  Rest of solution domains don't perform a cumulative sum.
 
 For a list of capabilities and details about the implementation go to the Conventional Monte Carlo page on our [Education](http://www.bli.uci.edu/vp/wiki/index.php/Education) site.
 
