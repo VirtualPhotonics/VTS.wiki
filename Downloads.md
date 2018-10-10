@@ -1,13 +1,12 @@
 ## Monte Carlo Command Line Application
 
-#### Current Version 4.3:
-[MC_v4.3.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.3/MC_v4.3.0Beta.zip)
+#### Current Version 4.5:
+[MC_v4.5.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.5/MC_v4.5.0Beta.zip)
 
 ### Release Notes
 
-* Corrected a bug found in the VTS library: TallyCount was getting incremented inside the fx loop so resulted in (number of Fx) x (actual TallyCount) in the detector output file.  Moved the increment outside the fx loop.  No unit tests can be added to test for this due to the nature of SimulationOutput and not exposing TallyCount.
-* Added TallyCount to all detectors in SimulationOutput and added unit tests to verify TallyCount determined correctly.  Found and fixed an error for TallyCount increment in TOfFx and Flu(X,Y,Z,w).
-* Updated dependencies in the Vts library
+* Updated the NuGet packages and removed unused packages.
+* Basic Monte Carlo solver did not calculate reflectance results across wavelength correctly.  For ROfRho and ROfFx the RatRho/FxMC arrays needed to be cleared inside the loop over OPs because they are created by a cumulative sum in those methods.  Rest of solution domains don't perform a cumulative sum.
 
 For a list of capabilities and details about the implementation go to the Conventional Monte Carlo page on our [Education](http://www.bli.uci.edu/vp/wiki/index.php/Education) site.
 
@@ -22,15 +21,14 @@ JSON Editor online - for editing the JSON input files, visit [www.jsoneditoronli
 
 ## VTS MATLAB Package 
 
-#### Current Version 4.3:
-[VTS_MATLAB_v4.3.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.3/VTS_MATLAB_v4.3.0Beta.zip)
+#### Current Version 4.5:
+[VTS_MATLAB_v4.5.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.5/VTS_MATLAB_v4.5.0Beta.zip)
 
 ### Release Notes
 
-* Changed the colormap to jet for the MATLAB figures
-* Corrected a bug found in the VTS library: TallyCount was getting incremented inside the fx loop so resulted in (number of Fx) x (actual TallyCount) in the detector output file.  Moved the increment outside the fx loop.  No unit tests can be added to test for this due to the nature of SimulationOutput and not exposing TallyCount.
-* Added TallyCount to all detectors in SimulationOutput and added unit tests to verify TallyCount determined correctly.  Found and fixed an error for TallyCount increment in TOfFx and Flu(X,Y,Z,w).
-* Updated dependencies in the Vts library
+* Changed background color of relative error maps to black.
+* Updated the NuGet packages and removed unused packages.
+* Basic Monte Carlo solver did not calculate reflectance results across wavelength correctly.  For ROfRho and ROfFx the RatRho/FxMC arrays needed to be cleared inside the loop over OPs because they are created by a cumulative sum in those methods.  Rest of solution domains don't perform a cumulative sum.
 
 This release contains sample scripts for the following:
 * using MATLAB to call the solvers in the VTS Libraries.
