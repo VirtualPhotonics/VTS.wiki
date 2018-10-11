@@ -96,19 +96,20 @@ __Results Folder Names:__
 * myResults_mua1_0.03
 * myResults_mua1_0.04
 #### Run the simulation specifying one of the txt input files and an output folder and a 3D parameter sweep
+#### Note: if g and mus are in the parameter sweep, make sure to specify the mus sweep *after* the g sweep
 ```
-C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath=C:\MonteCarlo\NewResults outname=myResults paramsweep=mua1,0.01,0.03,2 paramsweep=mus1,1.0,1.2,2 paramsweep=g1,0.8,0.9,2
+C:\MonteCarlo\Application\mc infile=C:\MonteCarlo\Simulation\infile_database.txt outpath=C:\MonteCarlo\NewResults outname=myResults paramsweep=mua1,0.01,0.03,2 paramsweep=g1,0.8,0.9,2 paramsweep=mus1,5.0,6.0,2 
 ```
 
 __Input File:__ C:\MonteCarlo\Simulation\infile_database.txt<br/>
 __Output Path:__ C:\MonteCarlo\NewResults<br/>
 __Output tag:__ myResults<br/>
 __Results Folder Names:__
-* myResults_mua1_0.01_mus1_1.00_g1_0.80
-* myResults_mua1_0.01_mus1_1.00_g1_0.90
-* myResults_mua1_0.01_mus1_1.20_g1_0.80
-* myResults_mua1_0.01_mus1_1.20_g1_0.90
-* myResults_mua1_0.03_mus1_1.00_g1_0.80
-* myResults_mua1_0.03_mus1_1.00_g1_0.90
-* myResults_mua1_0.03_mus1_1.20_g1_0.80
-* myResults_mua1_0.03_mus1_1.20_g1_0.90
+* myResults_mua1_0.01_g1_0.80_mus1_5.00
+* myResults_mua1_0.01_g1_0.80_mus1_6.00
+* myResults_mua1_0.01_g1_0.90_mus1_5.00
+* myResults_mua1_0.01_g1_0.90_mus1_6.00
+* myResults_mua1_0.03_g1_0.80_mus1_5.00
+* myResults_mua1_0.03_g1_0.80_mus1_6.00
+* myResults_mua1_0.03_g1_0.90_mus1_5.00
+* myResults_mua1_0.03_g1_0.90_mus1_6.00
