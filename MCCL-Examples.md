@@ -17,17 +17,20 @@ __geninfiles__ - generates sample infiles and names them infile_XXX.txt
 __mua1__ - absorption coefficient for tissue layer 1<br/>
 __mus1__ - scattering coefficient for tissue layer 1<br/>
 __n1__ - refractive index for tissue layer 1<br/>
-__g1__ - anisotropy for tissue layer 1
+__g1__ - anisotropy for tissue layer 1<br/>
+__d1__ - thickness for tissue layer 1
 
 __mua2__ - absorption coefficient for tissue layer 2<br/>
 __mus2__ - scattering coefficient for tissue layer 2<br/>
 __n2__ - refractive index for tissue layer 2<br/>
-__g2__ - anisotropy for tissue layer 2
+__g2__ - anisotropy for tissue layer 2<br/>
+__d2__ - thickness for tissue layer 2
 
 __muai__ - absorption coefficient for tissue layer i<br/>
 __musi__ - scattering coefficient for tissue layer i<br/>
 __ni__ - refractive index for tissue layer i<br/>
-__gi__ - anisotropy for tissue layer i
+__gi__ - anisotropy for tissue layer i<br/>
+__di__ - thickness for tissue layer i
 
 ## Program Structure
 
