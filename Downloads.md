@@ -1,11 +1,18 @@
 ## Monte Carlo Command Line Application
 
-#### Current Version 4.5:
-[MC_v4.5.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.5/MC_v4.5.0Beta.zip)
+#### Current Version 4.6:
+[MC_v4.6.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.6/MC_v4.6.0Beta.zip)
 
 ### Release Notes
 
-* Updated the NuGet packages and removed unused packages.
+* Added capability to perform parameter sweep on N using parameter "nphot" (to distinguish from "n" of OPs).  Added unit test for this and also 2D parameter sweep.
+*  Found and fixed a bug in the code when running unit tests on Linux using parameter sweeps.
+* Updated the code to allow the user to specify sweeps with non-uniformly spaced values.  New directive is paramsweeplist=<Parameter>,NumVals,Val1,Val2,...  Added unit test to verify output of this new directive is correct.
+* Added new detector Flu(rho,z,ft) and unit test.  Beefed up unit test for Flu(x,y,z,ft) to check the integral of fluence sums to Atot/mua as I did in unit test for Flu(rho,z,ft).
+* Updated MATLAB post-processing to plot results of newly added Flu(rho,z,omega) detector.
+* Added a new detector Flu(fx,z) and unit test.
+* Added Flu(fx,z) to SimulationInputProvider and added code to MATLAB post-processing code to verify and plot results.
+* Added post-processing for existing detector ROfFxAndTime and verified results.
 
 For a list of capabilities and details about the implementation go to the Conventional Monte Carlo page on our [Education](http://www.bli.uci.edu/vp/wiki/index.php/Education) site.
 
@@ -20,14 +27,12 @@ JSON Editor online - for editing the JSON input files, visit [www.jsoneditoronli
 
 ## VTS MATLAB Package 
 
-#### Current Version 4.5:
-[VTS_MATLAB_v4.5.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.5/VTS_MATLAB_v4.5.0Beta.zip)
+#### Current Version 4.6:
+[VTS_MATLAB_v4.6.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.6/VTS_MATLAB_v4.6.0Beta.zip)
 
 ### Release Notes
 
-* Changed background color of relative error maps to black.
-* Updated the NuGet packages and removed unused packages.
-* Basic Monte Carlo solver did not calculate reflectance results across wavelength correctly.  For ROfRho and ROfFx the RatRho/FxMC arrays needed to be cleared inside the loop over OPs because they are created by a cumulative sum in those methods.  Rest of solution domains don't perform a cumulative sum.
+* Fixed a bug in VtsSpectroscopy call to IntralipidScatterer to use vol_frac instead of VolumeFraction.  Added vol_frac to MieScatterer call.  Added two examples using Intralipid and Mie scatterer specifications.
 
 This release contains sample scripts for the following:
 * using MATLAB to call the solvers in the VTS Libraries.
