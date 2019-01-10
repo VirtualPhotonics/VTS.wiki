@@ -1,10 +1,3 @@
-Download:
-To download the Monte Carlo command-line application visit our GitHub site.
-
-Application Instructions
-Additional Documentation
-For a description of the command-line parameters and sample command-line inputs visit our documentation on GitHub.
-
 Simulation Input:
 Number of photons
 OutputName: name of folder to place results
