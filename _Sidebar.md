@@ -8,7 +8,7 @@
     * [Getting Started](/VirtualPhotonics/VTS/wiki/MCCL-Getting-Started)
     * [Editing infiles](/VirtualPhotonics/VTS/wiki/MCCL-Editing-infiles)
     * [Examples](/VirtualPhotonics/VTS/wiki/MCCL-Examples)
-    * [Capabilities & Implementation](http://www.bli.uci.edu/vp/wiki/index.php?title=Conventional_Monte_Carlo)
+    * [Capabilities & Implementation](/VirtualPhotonics/VTS/wiki/MCCL-Capabilities-And-Implementation)
     * [Source Definitions](/VirtualPhotonics/VTS/wiki/documents/2017_07_28_LightSources-V6.pdf)
     * [Post Processor](/VirtualPhotonics/VTS/wiki/MCCL-Post-Processor)
     * [FAQ](/VirtualPhotonics/VTS/wiki/MCCL-FAQ)
