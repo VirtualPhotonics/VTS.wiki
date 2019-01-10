@@ -17,7 +17,7 @@
 For descriptions of all sources click here.
 * **DirectionalPointSource (Position pointLocation, Direction direction, int initialTissueRegionIndex)**. This describes a directional point source with a specified orientation e.g. 
 1. normal to tissue surface, starting inside tissue: Position=(0,0,0), Direction=(0,0,1), initialTissueRegionIndex=1.This photon does not go through Fresnel at the tissue surface.
-![SOURCES](VirtualPhotonics/VTS/wiki/images/MC-Dir-Point-Source.png)
+![](/VirtualPhotonics/VTS/wiki/images/MC-Dir-Point-Source.png)
 2. If Position=(0,0,0) and initialTissueRegionIndex=0, then the photon goes through Fresnel at the tissue surface. This means that some photons, depending on their direction, will be reflected at the tissue surface.
 ### **Tissues:**
 Tissues are comprised of Tissue Regions. Example input files are bundled with the MC1.0 download or can be downloaded from the VTS GUI using the Monte Carlo Solver Panel and clicking "Download Prototype Input Files".
