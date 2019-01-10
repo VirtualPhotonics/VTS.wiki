@@ -1,6 +1,9 @@
 Simulation Input:
+
 Number of photons
+
 OutputName: name of folder to place results
+
 Simulation Options: Seed (-1=random, >=0 reproducible simulation)
 Simulation Options: Absorption Weighting Type (Analog, Discrete Absorption Weighting, Continuous Absorption Weighting)
 Simulation Options: Phase Function Type (Henyey-Greenstein, Bidirectional)
