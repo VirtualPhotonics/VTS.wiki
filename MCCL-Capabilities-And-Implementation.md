@@ -67,6 +67,6 @@ generate specified detector tally results. Use "mc_post help" for options.
 ### **Perturbation Monte Carlo (pMC)**:
 Perturbation Monte Carlo (pMC) capabilities available that will provide
 detector tally results for perturbed optical properties (mua and mus).
-1. R(rho)[pMCROfRho] DAW unit tested
-2. R(rho,t) [pMCROfRhoAndTime] DAW unit tested
+1. R(ρ)[pMCROfRho] DAW unit tested
+2. R(ρ,t) [pMCROfRhoAndTime] DAW unit tested
 ***
