@@ -1,31 +1,24 @@
-Simulation Input:
-
-Number of photons
-
-OutputName: name of folder to place results
-
-Simulation Options: Seed (-1=random, >=0 reproducible simulation)
-Simulation Options: Absorption Weighting Type (Analog, Discrete Absorption Weighting, Continuous Absorption Weighting)
-Simulation Options: Phase Function Type (Henyey-Greenstein, Bidirectional)
-Simulation Options: Track statistics (number of photons out top, bottom, killed and how killed)
-Simulation Options: Indicator to Write Histories to Binary File
-Simulation Options: Russian Roulette weight threshold, threshold > 0.0 (typical value 0.0001) game of chance with probability 0.1 played when photon weight below threshold, threshold=0.0 then no RR performed
-Source definition
-Tissue definition
-Detectors to be tallied
-Simulation Output:
-Detector tallies written to binary files named [].
-Second moment tallies written to binary files named []_2.
-Sources:
+# **Simulation Input:**
+1. Number of photons
+2. OutputName: name of folder to place results
+3. Simulation Options: Seed (-1=random, >=0 reproducible simulation)
+4. Simulation Options: Absorption Weighting Type (Analog, Discrete Absorption Weighting, Continuous Absorption Weighting)
+5. Simulation Options: Phase Function Type (Henyey-Greenstein, Bidirectional)
+6. Simulation Options: Track statistics (number of photons out top, bottom, killed and how killed)
+7. Simulation Options: Indicator to Write Histories to Binary File
+8. Simulation Options: Russian Roulette weight threshold, threshold > 0.0 (typical value 0.0001) game of chance with probability 0.1 played when photon weight below threshold, threshold=0.0 then no RR performed
+9. Source definition
+10. Tissue definition
+11. Detectors to be tallied
+# **Simulation Output:**
+1. Detector tallies written to binary files named [].
+2. Second moment tallies written to binary files named []_2.
+# **Sources:**
 For descriptions of all sources click here.
-
-
-
-directional point source
-DirectionalPointSource (Position pointLocation, Direction direction, int initialTissueRegionIndex). This describes a directional point source with a specified orientation e.g.
-normal to tissue surface, starting inside tissue: Position=(0,0,0), Direction=(0,0,1), initialTissueRegionIndex=1.This photon does not go through Fresnel at the tissue surface.
-If Position=(0,0,0) and initialTissueRegionIndex=0, then the photon goes through Fresnel at the tissue surface. This means that some photons, depending on their direction, will be reflected at the tissue surface.
-Tissues:
+* **DirectionalPointSource (Position pointLocation, Direction direction, int initialTissueRegionIndex)**. This describes a directional point source with a specified orientation e.g. 
+1. normal to tissue surface, starting inside tissue: Position=(0,0,0), Direction=(0,0,1), initialTissueRegionIndex=1.This photon does not go through Fresnel at the tissue surface.
+2. If Position=(0,0,0) and initialTissueRegionIndex=0, then the photon goes through Fresnel at the tissue surface. This means that some photons, depending on their direction, will be reflected at the tissue surface.
+# **Tissues:**
 Tissues are comprised of Tissue Regions. Example input files are bundled with the MC1.0 download or can be downloaded from the VTS GUI using the Monte Carlo Solver Panel and clicking "Download Prototype Input Files".
 
 MultiLayerTissue (IList<LayerRegion>).
