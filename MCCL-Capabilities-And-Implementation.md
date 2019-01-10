@@ -1,4 +1,4 @@
-# **Simulation Input:**
+### # **Simulation Input:**
 1. Number of photons
 2. OutputName: name of folder to place results
 3. Simulation Options: Seed (-1=random, >=0 reproducible simulation)
