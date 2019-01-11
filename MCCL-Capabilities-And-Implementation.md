@@ -1,3 +1,5 @@
+The Monte Carlo Command Line (MCCL) application is executed with an input file that specifies execution parameters, the source, tissue and detector(s).  There are also post-processing capabilities that enables the user to save pertinent information to a database and post-process that database specifying the same or alternate detectors.  The post-processing capabilities can also be set up to enable perturbation Monte Carlo results.  Details are provided below. 
+
 ### **Simulation Input:**
 1. Number of photons
 2. OutputName: name of folder to place results
