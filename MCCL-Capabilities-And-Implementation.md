@@ -75,3 +75,4 @@ detector tally results for perturbed optical properties (mua and mus).
 1. R(ρ)[pMCROfRho] DAW unit tested
 2. R(ρ,t) [pMCROfRhoAndTime] DAW unit tested
 ***
+**Reference:** Hayakawa et al., "Perturbation Monte Carlo methods to solve inverse photon migration problems in heterogeneous tissues", Optics Letters 26(17), 2001.
