@@ -3,18 +3,23 @@ The Monte Carlo Command Line (MCCL) application is executed with an input file t
 ### **Simulation Input:**
 1. Number of photons
 2. OutputName: name of folder to place results
-3. Simulation Options: Seed (-1=random, >=0 reproducible simulation)
-4. Simulation Options: Absorption Weighting Type (Analog, Discrete Absorption Weighting, Continuous Absorption Weighting)
-5. Simulation Options: Phase Function Type (Henyey-Greenstein, Bidirectional)
-6. Simulation Options: Track statistics (number of photons out top, bottom, killed and how killed)
-7. Simulation Options: Indicator to Write Histories to Binary File
-8. Simulation Options: Russian Roulette weight threshold, threshold > 0.0 (typical value 0.0001) game of chance with probability 0.1 played when photon weight below threshold, threshold=0.0 then no RR performed
-9. Source definition
-10. Tissue definition
-11. Detectors to be tallied
+3. Simulation Options: 
+   * Seed (-1=random, >=0 reproducible simulation)
+   * Random Number Generator type
+   * Absorption Weighting Type (Analog, Discrete Absorption Weighting, Continuous Absorption Weighting)
+   * Phase Function Type (Henyey-Greenstein, Bidirectional)
+   * Database Type (for post-processing uses)
+   * Track statistics (number of photons out top, bottom, killed and how many killed
+   * Russian Roulette weight threshold, threshold > 0.0 (typical value 0.0001) game of chance with probability 0.1 played when photon weight below threshold, threshold=0.0 then no RR performed
+4. Source definition
+5. Tissue definition
+6. Detectors to be tallied
 ### **Simulation Output:**
 1. Detector tallies written to binary files named [].
 2. Second moment tallies written to binary files named []_2.
+
+MATLAB script files are included with the download to read these binary files and plot the results.
+
 ### **Sources:**
 For descriptions of all sources click [here](/VirtualPhotonics/VTS/wiki/documents/2017_07_28_LightSources-V6.pdf).
 * **DirectionalPointSource (Position pointLocation, Direction direction, int initialTissueRegionIndex)**. This describes a directional point source with a specified orientation e.g. 
