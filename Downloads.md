@@ -20,7 +20,7 @@ To get a list of parameters and usage, type "mc help" at the command line.
 
 **Requirements:**
 * On Windows: .NET Framework 4.6.1 - download [here](https://www.microsoft.com/en-us/download/details.aspx?id=49981)
-* On Linux and Mac: Mono 4.2 - download [here](http://www.mono-project.com/download/)
+* On Linux and Mac: Mono 5.14.0 - download [here](http://www.mono-project.com/download/)
 
 Useful Tools:
 JSON Editor online - for editing the JSON input files, visit [www.jsoneditoronline.org](http://www.jsoneditoronline.org)
