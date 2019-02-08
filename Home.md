@@ -8,7 +8,7 @@ The Virtual Photonics Technology Initiative was established by the Laser Microbe
 ## Acknowledgement
 LAMMP Use the following acknowledgement in publications or applications that make use of this open source software or underlying technology and research:
  
-NIBIB"This work was made possible in part by the Laser Microbeam and Medical Program (LAMMP: P41 EB015890-33), an NIH/NIBIB Biotechnology Resource Center."
+"This work was made possible in part by the Laser Microbeam and Medical Program (LAMMP: P41 EB015890-33), an NIH/NIBIB Biotechnology Resource Center."
 
 ![LAMMP](/VirtualPhotonics/VTS/wiki/images/Home_NIH-NIBIB200.png) ![LAMMP](/VirtualPhotonics/VTS/wiki/images/Home_NIH-NIGMS200.png)
 
