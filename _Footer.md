@@ -1,2 +1,2 @@
 **Virtual Photonics Technology Initiative**<br/>
-[Project Site](http://www.virtualphotonics.org/) | [Discussion](https://groups.google.com/forum/#!forum/virtual-photonics) | [Education](http://www.bli.uci.edu/vp/wiki/index.php/Education)
+[Project Site](https://virtualphotonics.org/) | [Discussion](https://groups.google.com/forum/#!forum/virtual-photonics) | [Education](https://virtualphotonics.dotnest.com)
