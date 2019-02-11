@@ -8,7 +8,7 @@ Currently MultiLayerTissue assumes an air layer above and below the tissue layer
 
 ### How do I know how many photons are lost out the bottom of the tissue?
 
-Adding TDiffuseDetectorInput into the list of Detector Inputs in the infile will provide output of the photon weight lost out the bottom of the tissue.
+Adding TDiffuseDetectorInput into the list of Detector Inputs in the infile will provide output of the photon weight lost out the bottom of the tissue.  Or setting TrackStatistics to true in the Options portion of the infile will generate a statistics.txt file that lists the number of photons out the bottom of the tissue.
 
 ### Can I specify the same detector twice in the infile?
 
