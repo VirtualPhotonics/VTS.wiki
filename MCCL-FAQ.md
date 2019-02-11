@@ -1,6 +1,6 @@
 ### How many photons should I run, that is, what should I set "N" in the infile to?
 
-You want to generate results that have a relative error < 3-5%. Relative error is the Standard Deviation divided by the Mean. To generate Standard Deviation estimates, set "TallySecondMoment" to true in the Simulation Options portion of the infile and run the simulation. In the MATLAB script files that post-process the MCCL results, the Standard Deviation is determined but not plotted. In the script "load_results_script", you can access the these values by "results{di}.ROfRho.Stdev" if, for example, you specified an ROfRho detector in your infile.
+You want to generate results that have a relative error < 3-5%. Relative error is the Standard Deviation divided by the Mean. To generate Standard Deviation estimates, set "TallySecondMoment" to true for each detector of interest in the DetectorInputs portion of the infile and run the simulation. In the MATLAB script files that post-process the MCCL results, the Standard Deviation is determined but not plotted. In the script "load_results_script", you can access the these values by "results{di}.ROfRho.Stdev" if, for example, you specified an ROfRho detector in your infile.
 
 ### How do I specify a semi-infinite layered medium?
 
