@@ -10,6 +10,8 @@ __paramsweep__ - takes the sweep parameter name and values in the format:<br/>
 __`paramsweep=<SweepParameterType>,Start,Stop,Count`__<br/>
 __paramsweepdelta__ - takes the sweep parameter name and values in the format:<br/>
 __`paramsweepdelta=<SweepParameterType>,Start,Stop,Delta`__<br/>
+__paramsweeplist__ - takes the sweep parameter name and values in the format:<br/>
+__`paramsweeplist=<SweepParameterType>,number of values,val1,val2,...,valn`__<br/>
 __geninfiles__ - generates sample infiles and names them infile_XXX.txt
 
 ### Values for SweepParameterType
@@ -31,6 +33,8 @@ __musi__ - scattering coefficient for tissue layer i<br/>
 __ni__ - refractive index for tissue layer i<br/>
 __gi__ - anisotropy for tissue layer i<br/>
 __di__ - thickness for tissue layer i
+
+__nphot__ - number of photons to launch from the source
 
 ## Program Structure
 
