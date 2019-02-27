@@ -1,2 +1,2 @@
 **Virtual Photonics Technology Initiative**<br/>
-[Project Site](https://virtualphotonics.org/) | [Discussion](https://groups.google.com/forum/#!forum/virtual-photonics) | [Education](https://virtualphotonics.dotnest.com)
+[Project Site](https://virtualphotonics.org/) | [Discussion](https://groups.google.com/forum/#!forum/virtual-photonics) | [Education](https://education.virtualphotonics.org)
