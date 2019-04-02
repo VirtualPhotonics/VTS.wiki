@@ -1,20 +1,16 @@
 ## Monte Carlo Command Line Application
 
-#### Current Version 4.6:
-[MC_v4.6.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.6/MC_v4.6.0Beta.zip)
+#### Current Version 4.7:
+[MC_v4.7.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.7/MC_v4.7.0Beta.zip)
 
 ### Release Notes
 
-* Added capability to perform parameter sweep on N using parameter "nphot" (to distinguish from "n" of OPs).  Added unit test for this and also 2D parameter sweep.
-*  Found and fixed a bug in the code when running unit tests on Linux using parameter sweeps.
-* Updated the code to allow the user to specify sweeps with non-uniformly spaced values.  New directive is paramsweeplist=<Parameter>,NumVals,Val1,Val2,...  Added unit test to verify output of this new directive is correct.
-* Added new detector Flu(rho,z,ft) and unit test.  Beefed up unit test for Flu(x,y,z,ft) to check the integral of fluence sums to Atot/mua as I did in unit test for Flu(rho,z,ft).
-* Updated MATLAB post-processing to plot results of newly added Flu(rho,z,omega) detector.
-* Added a new detector Flu(fx,z) and unit test.
-* Added Flu(fx,z) to SimulationInputProvider and added code to MATLAB post-processing code to verify and plot results.
-* Added post-processing for existing detector ROfFxAndTime and verified results.
+* Updated all the NuGet packages
+* Fixed SolverFactory and VtsJsonSerializer to fix breaking changes in one on the libraries. 
+* Added modifications to allow infile tissue optical property specifications using Mus and no Musp, Musp and no Mus or both.  If both are specified and are inconsistent, Musp is used to define Mus.
+* Added InfiniteCylinderTissueRegion.  This is a cylinder with a central axis along the y-axis and parallel with the tissue surface.  There are no caps on the cylinder.  This was added because a very elongated EllipsoidTissueRegion was used to mimick such a cylinder.  The code for the cylinder is simpler than the ellipsoid and runs a little faster.  
 
-For a list of capabilities and details about the implementation go to the Conventional Monte Carlo page on our [Education](http://www.bli.uci.edu/vp/wiki/index.php/Education) site.
+For a list of capabilities and details about the implementation go to the Conventional Monte Carlo page on our [Education](https://education.virtualphotonics.org) site.
 
 To get a list of parameters and usage, type "mc help" at the command line.
 
@@ -27,12 +23,14 @@ JSON Editor online - for editing the JSON input files, visit [www.jsoneditoronli
 
 ## VTS MATLAB Package 
 
-#### Current Version 4.6:
-[VTS_MATLAB_v4.6.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.6/VTS_MATLAB_v4.6.0Beta.zip)
+#### Current Version 4.7:
+[VTS_MATLAB_v4.7.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.7/VTS_MATLAB_v4.7.0Beta.zip)
 
 ### Release Notes
 
-* Fixed a bug in VtsSpectroscopy call to IntralipidScatterer to use vol_frac instead of VolumeFraction.  Added vol_frac to MieScatterer call.  Added two examples using Intralipid and Mie scatterer specifications.
+* Updated all the NuGet packages
+* Fixed SolverFactory and VtsJsonSerializer to fix breaking changes in one on the libraries. 
+* In load_results_script.m, corrected typo in title for R(fx) plot.
 
 This release contains sample scripts for the following:
 * using MATLAB to call the solvers in the VTS Libraries.
@@ -55,12 +53,12 @@ These files will only work for MATLAB on Windows.
 * Added a French version of the strings resource file.
 * Modified complex plots toggle buttons Max and Curve.  The Max selection: 1) for Amplitude/Phase, plot max relative to each amplitude/phase plot  so all max values are 1, 2) for real/imag, plot max for real relative to real plots and imag relative to imag plots.  The Curve selection 1) for Amplitude/Phase, plot plots greater than first, divided by the first amplitude/phase plot, 2) for real/imag, plot real plots greater than first divided by first real plot, plot imag plots greater than first divided by first imag plot.
 * Added DoubleToStringConverter to the RangeView and OpticalPropertiesView so that it will put the values in the correct international format.
-* Fixed the DoubleToStringConverter to allow converting ints and fixed the unit tests to refect this.
+* Fixed the DoubleToStringConverter to allow converting ints and fixed the unit tests to reflect this.
 * Modified Forward Solver panel so that when DistributedGaussianSourceSDA solver selected, all time-dependent solution domain options are unavailable because this code is not implemented yet.  Added unit tests to verify code and added unit test to verify TwoLayerSDA selection does not show "use spectral panel inputs" checkbox.
 * Fixed unit tests to pass when another language is selected.
 * Cleaned up the code to access strings directly from the XAML.
 
-The functionality of this Desktop application mirrors that of our [Silverlight](http://www.virtualphotonics.org/software-silverlight-gui) application.
+The functionality of this Desktop application mirrors that of our [Silverlight](https://virtualphotonics.org/software-silverlight-gui) application.
 
 **Requirements:** 
 * On Windows: .NET Framework 4.6.1 - download [here](https://www.microsoft.com/en-us/download/details.aspx?id=4998)
