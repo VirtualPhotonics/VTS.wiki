@@ -11,4 +11,4 @@ Alternatively you can install using the NuGet [Package Manager Console](https://
 Install-Package VirtualPhotonics.Vts
 ```
 ## Documentation
-We have MSDN style [developer documentation](http://www.virtualphotonics.org/VTSDocumentation/) for the VTS library.
+We have MSDN style [developer documentation](http://computationalbiophotonics.org/VTSDocumentation/) for the VTS library.
