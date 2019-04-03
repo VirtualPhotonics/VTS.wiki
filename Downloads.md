@@ -58,6 +58,9 @@ These files will only work for MATLAB on Windows.
 * Added the Mie Scatterer to the Spectral Panel.
 * Added a Cancel button to the Fluence Panel for long running execution.
 * Added more error reporting in message window and fixed a crash bug.
+* On Fluence Panel enabled fluence(rho,z,ft) solutions for Two Layer SDA.
+* On Monte Carlo Panel Save Simulation Results button now saves results in a folder structure that load_results_script.m expects.
+* Added documentation and sample scripts to replot data that was saved using Export Data on the Plot and Map Views.
 
 The functionality of this Desktop application mirrors that of our [Silverlight](https://virtualphotonics.org/software-silverlight-gui) application.
 
