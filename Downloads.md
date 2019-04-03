@@ -48,11 +48,6 @@ These files will only work for MATLAB on Windows.
 [Vts.Gui.Wpf.Installer.msi](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/releases/download/Version_2.4/Vts.Gui.Wpf.Installer.msi)
 
 ### Release Notes
-## Virtual Tissue Simulator (VTS) WPF Application Version 2.4
-
-**Download:** [Vts.Gui.Wpf.Installer.msi](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/releases/download/Version_2.4/Vts.Gui.Wpf.Installer.msi)
-
-### Release Notes
 * Added Volume Fraction as an input to the Mie type Scatterer.
 * Updated missing labels and fixed alignment in the GUI.
 * Added the Mie Scatterer to the Spectral Panel.
