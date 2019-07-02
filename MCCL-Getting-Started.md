@@ -22,9 +22,14 @@ To run on windows:
 
 To run on linux:
 * Requirements: Mono - instructions [here](https://www.howtoinstall.co/en/ubuntu/xenial/mono-complete)
-* Open a command window and set the current directory to the folder of the unzipped files
-* Type: "mono mc.exe infile=infile_one_layer_all_detectors.txt"
+* Make a folder to put the download zip file "mkdir foldername"
+* Download zip file and move to folder "mv MC_vx.x.xBeta.zip foldername"
+* Set current directory to folder "cd foldername" and unzip files "unzip MC_vx.x.xBeta.zip"
+* Make the MCCL an executable file "chmod 755 mc.exe"
+* To run sample infile "mono mc.exe infile=infile_one_layer_all_detectors.txt"
 * Output to the screen will be similar to that shown in figure above will be displayed
+* Output will be in folder named by infile "OutputName"
+* To view plots of results using Matlab, see next section
 
 ### Viewing the results using MATLAB
 For both windows and linux:
