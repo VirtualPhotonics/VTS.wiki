@@ -1,15 +1,15 @@
 ## Monte Carlo References
 
-# General transport theory
+**General transport theory**
 * J. Spanier and E.M. Gelbard. Monte Carlo Principles and Neutron Transport Problems. Addison-Wesley, Reading, MA, 1969.
 * G. Bell and S. Glasstone. Nuclear Reactor Theory. Reinhold Van Nostrand, 1970.
 * M. Case and P.F. Zweifel. Linear Transport Theory. Addison-Wesley, Reading, MA, 1967.
 
-# Estimators - Discrete absorption weighting (DAW) and continuous absorption weighting (CAW)
+**Estimators - Discrete absorption weighting (DAW) and continuous absorption weighting (CAW)**
 * C.K. Hayakawa, J. Spanier and V. Venugopalan. Comparative analysis of discrete and continuous absorption weighting estimators used in Monte Carlo simulations of radiative transport in turbid media. JOSA A, 31(2):301-311, February 2014.
-# Estimators - Temporal-frequency R(ft)
+**Estimators - Temporal-frequency R(ft)**
 * M. Testorf, U. ¨Osterburg, B. Pogue, and K. Paulsen. Sampling of time- and frequency-domain signals in Monte Carlo simulations of photon migration. Applied Optics, 38(1):236–245, January 1999.
-# Estimators - Spatial-frequency R(fx)
+**Estimators - Spatial-frequency R(fx)
 * A.R. Gardner and V. Venugopalan Accurate and efficient Monte Carlo solutions to the radiative transport equation in the spatial frequency domain. Optics Letters, 36(12):2269–2271, June 2011.
-# Estimators - Perturbation and differential Monte Carlo (pMC/dMC)
+**Estimators - Perturbation and differential Monte Carlo (pMC/dMC)
 * C.K. Hayakawa, J. Spanier, F. Bevilacqua, A.K. Dunn, J.S. You, B.J. Tromberg, and V. Venugopalan. Perturbation Monte Carlo methods to solve inverse photon migration problems in heterogeneous tissues. Optics Letters, 26(17):1335–1337, September 2001.
