@@ -64,7 +64,7 @@ Use a space after statements like __if__, __while__, __for__ and __foreach__
 ```
 Use a space before and after operators with the exception of ++ and --
 ```c#
-    for (i = 0; i &lt;= 10; i++)
+    for (i = 0; i <= 10; i++)
     {
         Console.WriteLine(i);
     }
