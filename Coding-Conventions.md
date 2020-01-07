@@ -70,10 +70,10 @@ Use a space before and after operators with the exception of ++ and --
     }
 ```
 ## Comments
-There are 2 types of comments in the code, XML comments and regular code comments. We use the XML comments to generate our [XML Comments, click here](/VirtualPhotonics/VTS/wiki/Visual-Studio-XML-Comment-Tags.<br />
+There are 2 types of comments in the code, XML comments and regular code comments. We use the XML comments to generate our XML Comments, [click here](/VirtualPhotonics/VTS/wiki/Visual-Studio-XML-Comment-Tags).<br />
 The style for the code comments is two slashes // even for multi-line comments. Avoid using /* comments */
 ## File Organization
-There should be one public type per source file but this file can contain multiple internal classes. Source files should ave the same name as the public class in the file. Directory names should follow the namespace of the class.<br /> 
+There should be one public type per source file but this file can contain multiple internal classes. Source files should have the same name as the public class in the file. Directory names should follow the namespace of the class.<br /> 
 The test projects should mirror the project they are testing in both structure and naming convention. There should be one test per class and it should be named the same as the class being tested and suffixed with the word Tests.<br />
 Example:<br /> 
 __SolverFactory.cs__ is the name of the file for the public class SolverFactory<br /> 
