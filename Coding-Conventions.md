@@ -49,7 +49,7 @@ Example:
     }
 ```
 ## Spacing
-Spacing improves the readability of the source-code, follow these guidlines for spacing:<br /> 
+Spacing improves the readability of the source-code, follow these guidelines for spacing:<br /> 
 Use a space after the comma between arguments in a function
 ```C#
     MyFunction(FirstParam, SecondParam, 10, 5);
