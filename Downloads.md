@@ -1,21 +1,18 @@
 ## Monte Carlo Command Line Application
 
-#### Current Version 4.8:
-[MC_v4.8.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.8/MC_v4.8.0Beta.zip)
-
+#### Current Version 4.9:
+[MC_v4.9.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.9/MC_v4.9.0Beta.zip)
 ### Release Notes
 
 * Updated all the NuGet packages
-* Added unit tests for all methods in FileIO
-* Added a reflectance cylindrical fiber detector that sits at the surface of the tissue 
-* Added an infinite cylinder tissue region with axis along y-axis and infinite in extent along this axis
-* Added tissue type with two concentric cylinder tissue regions within a layer
-* Added a fluorescence emission source that reads in Cartesian absorbed energy results from a previous run and generates the source according to the distribution within a specified tissue region according to the absorbed energy in that region
-* Added dynamic momentum transfer detectors as a function of spatial frequency
-* Fixed paramsweepdelta floating point error (Issue #21)
-* Updated xml comments so that documentation is correct
-* For linux users, updated GetMonoLibs.sh to use cert-sync instead of obsolete mozroots and check which linux distribution (e.g. debian, RedHat) you're on and cert-sync appropriately
-* MCPP: 1) added capability to specify input path using command line directive "inpath" (Issue #22), and 2) fixed bug in use of "outpath" in command line so that *all* files output to outpath folder (Issue #24).
+* Added ROfFxAndAngle, FluenceOfXAndYAndZAndTime and pMCROfXAndY detectors, unit tests and added code to load_results_script.m and loadMCResults.m to process them
+* Added ability for the photon to start with weight other than 1
+* Added fluorescence source capability based on the absorbed energy generated from a prior run.  This included FluorescentEmissionAOfXAndYAndZSource, AOfXAndYAndZLoader and ability to specify whether the photon is a) UNIF: started uniformly throughout absorbed energy region of tissue with weight equal to absorbed energy in that region, or b) CDF: started spatially according to a cumulative distribution function determined from the  absorbed energy map of the fluorescent region and weight 1.  Verified both methods provide statistically equivalent results.
+* Excised code to determine if a photon ray intersects an infinite cylinder so that it could be used for cylinders with orientations along any axis
+* Added ability to define bounding tissue region that creates a lateral border around tissue and related detector to tally total absorbed energy in that bounding volume, ATotalBoundingVolumeDetector.  Added CaplessCylinderTissueRegion to help in definition of bounding tissue region.
+* Renamed TallyDetails IsDosimetryTally to IsInternalSurfaceTally to be more generalized
+* Added unit tests for reflectance results that are a function of wavelength and two other independent variables, e.g. rho, time, fx, ft, so that it is clear how to unpack the single dimensioned return 
+* In load_results_script.m, found a bug in the calculation of total fluence and total radiance for those detectors that have theta angle dependence. Now total fluence/radiance for all fluence/radiance detectors calculate the same value.
 
 For a list of capabilities and details about the implementation go to the Conventional Monte Carlo page on our [Education](https://education.virtualphotonics.org) site.
 
@@ -30,13 +27,12 @@ JSON Editor online - for editing the JSON input files, visit [www.jsoneditoronli
 
 ## VTS MATLAB Package 
 
-#### Current Version 4.8:
-[VTS_MATLAB_v4.8.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.8/VTS_MATLAB_v4.8.0Beta.zip)
+#### Current Version 4.9:
+[VTS_MATLAB_v4.9.0Beta.zip](https://github.com/VirtualPhotonics/VTS/releases/download/Version_4.9/VTS_MATLAB_v4.9.0Beta.zip)
 
 ### Release Notes
 
 * Updated all the NuGet packages
-* Added code to plot new dynamic momentum transfer detectors as a function of spatial frequency
 
 This release contains sample scripts for the following:
 * using MATLAB to call the solvers in the VTS Libraries.
@@ -50,12 +46,11 @@ MATLAB (R2011b and higher)
 
 ## Virtual Tissue Simulator (VTS) WPF Application
 
-#### Current Version: Version 2.5
-[Vts.Gui.Wpf.Installer.msi](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/releases/download/Version_2.5/Vts.Gui.Wpf.Installer.msi)
+#### Current Version: Version 2.6
+[Vts.Gui.Wpf.Installer.msi](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/releases/download/Version_2.6/Vts.Gui.Wpf.Installer.msi)
 
 ### Release Notes
 * Updated all the NuGet packages.
-* Added the VP icon to the application window.
 
 The functionality of this Desktop application mirrors that of our [Silverlight](https://virtualphotonics.org/software-silverlight-gui) application.
 
