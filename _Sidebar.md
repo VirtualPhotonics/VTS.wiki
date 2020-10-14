@@ -1,6 +1,6 @@
 ### Software
 * [Virtual Tissue Simulator](/VirtualPhotonics/VTS/wiki/Virtual-Tissue-Simulator)
-* [Monte Carlo](/VirtualPhotonics/VTS/wiki/MCCL-Getting-Started)
+* [Monte Carlo](https://github.com/VirtualPhotonics/Vts.MonteCarlo/wiki)
     * Getting Started
        * [Linux](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started-on-Linux) 
        * [Mac](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started-on-Mac)
