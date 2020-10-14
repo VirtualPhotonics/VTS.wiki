@@ -1,11 +1,7 @@
-### Getting the Source Code
-* [Linux](/VirtualPhotonics/VTS/wiki/Getting-Started-on-Linux)
-* [Mac](/VirtualPhotonics/VTS/wiki/Getting-Started-on-Mac)
-* [Windows](/VirtualPhotonics/VTS/wiki/Getting-Started-in-Windows)
 ### Software
 * [Virtual Tissue Simulator](/VirtualPhotonics/VTS/wiki/Virtual-Tissue-Simulator)
-* [MCCL](/VirtualPhotonics/VTS/wiki/MCCL-Getting-Started)
-    * Getting the Download
+* [Monte Carlo](/VirtualPhotonics/VTS/wiki/MCCL-Getting-Started)
+    * Getting Started
        * [Linux](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started-on-Linux) 
        * [Mac](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started-on-Mac)
        * [Windows](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-Getting-Started-on-Windows)
@@ -20,6 +16,12 @@
 * [WPF Application](/VirtualPhotonics/Vts.Gui.Wpf/wiki)
 * [Latest Downloads](/VirtualPhotonics/VTS/wiki/Downloads)
 * [Releases](/VirtualPhotonics/VTS/releases)
+
+### Getting Started with the Code
+* [Linux](/VirtualPhotonics/VTS/wiki/Getting-Started-on-Linux)
+* [Mac](/VirtualPhotonics/VTS/wiki/Getting-Started-on-Mac)
+* [Windows](/VirtualPhotonics/VTS/wiki/Getting-Started-in-Windows)
+
 ### Contributing
 * [Coding Conventions](/VirtualPhotonics/VTS/wiki/Coding-Conventions)
 * [Compile & Run the VTS](https://github.com/VirtualPhotonics/VTS/wiki/Compile-and-run-the-VTS)
