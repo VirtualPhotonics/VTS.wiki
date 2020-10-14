@@ -1,4 +1,4 @@
-### Getting Started
+### Getting Started with Source Code
 * [Linux](/VirtualPhotonics/VTS/wiki/Getting-Started-on-Linux)
 * [Mac](/VirtualPhotonics/VTS/wiki/Getting-Started-on-Mac)
 * [Windows](/VirtualPhotonics/VTS/wiki/Getting-Started-in-Windows)
