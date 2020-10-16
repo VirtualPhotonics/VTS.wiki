@@ -56,6 +56,7 @@ The Monte Carlo command-line (MCCL) application and the post processor applicati
 The unit tests can be run using dotnet build and dotnet test on the test projects:
 
 **Vts Tests**
+
 `dotnet build src/Vts.Test/Vts.Test.csproj -c Debug`
 
 `dotnet build src/Vts.Test/Vts.Test.csproj -c Release`
@@ -65,6 +66,7 @@ The unit tests can be run using dotnet build and dotnet test on the test project
 `dotnet test src/Vts.Test/Vts.Test.csproj -c Release`
 
 **MCCL Tests**
+
 `dotnet build src/Vts.MonteCarlo.CommandLineApplication.Test/Vts.MonteCarlo.CommandLineApplication.Test.csproj -c Debug`
 
 `dotnet build src/Vts.MonteCarlo.CommandLineApplication.Test/Vts.MonteCarlo.CommandLineApplication.Test.csproj -c Release`
@@ -74,6 +76,7 @@ The unit tests can be run using dotnet build and dotnet test on the test project
 `dotnet test src/Vts.MonteCarlo.CommandLineApplication.Test/Vts.MonteCarlo.CommandLineApplication.Test.csproj -c Release`
 
 **MCPP Tests**
+
 `dotnet build src/Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Test.csproj -c Debug`
 
 `dotnet build src/Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Test.csproj -c Release`
