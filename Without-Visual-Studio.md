@@ -1,23 +1,55 @@
-<h1>Build, Test and Run the VTS without Visual Studio</h1>
-<p>After&nbsp;pulling down the source code from GitHub&nbsp;and installing the prerequisites</a>, you can run the batch files to build the solution, run the unit tests and bring up the VTS GUI.</p>
-<p>There&nbsp;are&nbsp;several batch files (.bat) in the root of the Vts folder for this purpose:</p>
-<ul>
-<li>BuildTestRelease.bat - This file cleans up all the&nbsp;build folders and&nbsp;calls all other batch files</li>
-<li>DesktopBuild.bat - Builds the main desktop projects in the solution</li>
-<li>DesktopTests.bat - Runs the unit tests for the desktop projects</li>
-</ul>
-<p>There are also 2 batch files within the solution that are used to create the release versions of MCCL application&nbsp;and the MATLAB package.</p>
-<ul>
-<li>..\VTS\matlab\CreateRelease.bat</li>
-<li>..\VTS\src\Vts.MonteCarlo.CommandLineApplication\CreateRelease.bat</li>
-</ul>
-<p>To build the entire solution in Debug and Release, right click the BuildTestRelease.bat file and select "Run as administrator".<br /> <span style="color: #ff0000;"><strong>Note: This batch file will delete the build folder, the bin directory in the MonteCarlo.CommandLineApplication project and the Vts_library folder in matlab\vts_wrapper.</strong></span></p>
-<p>All the applications and dlls are output to the build folder, the desktop unit test results are output to 2 XML files in the root folder, TestResult-Vts-Debug.xml and TestResult-Vts-Release.xml.</p>
-<p>Each of the batch files can be run separately but DesktopTests.bat does require that all configurations of the Desktop projects have been built.</p>
-<p>To build only the desktop projects:</p>
-<ul>
-<li>Run <strong>DesktopBuild.bat</strong> as administrator</li>
-<li>Run <strong>DesktopTests.bat</strong></li>
-<li>The MCCL command-line&nbsp;application can be accessed here:<br /> ..\VTS\build\apps\mc\Release\mc.exe</li>
-</ul>
-<p>The MonoBuild.sh file is a shell script for Linux that will build the desktop projects (Silverlight does not work on Linux) and create the build folder. This file requires that Mono be installed on Linux.</p>
+## Build, Test and Run the VTS without Visual Studio
+After pulling down the source code from GitHub and installing the prerequisites, there are a few options for building the VTS and MCCL.
+
+The main VTS project is a .NET Standard library and can be built from the command line (or PowerShell) using dotnet build:
+
+`dotnet build $PWD\src\Vts\Vts.csproj -c Debug`
+
+`dotnet build $PWD\src\Vts\Vts.csproj -c Release`
+ 
+The Monte Carlo command-line (MCCL) application and the post processor application are .NET Core and can also be built using dotnet build:
+
+`dotnet build $mcclcsproj -c Debug`
+
+`dotnet build $mcclcsproj -c Release`
+
+`dotnet build $mcppcsproj -c Debug`
+
+`dotnet build $mcppcsproj -c Release`
+
+The unit tests can be run using dotnet build and dotnet test on the test projects:
+
+`dotnet build $PWD\src\Vts.Test\Vts.Test.csproj -c Debug`
+
+`dotnet build $PWD\src\Vts.Test\Vts.Test.csproj -c Release`
+
+`dotnet test $PWD\src\Vts.Test\Vts.Test.csproj -c Debug`
+
+`dotnet test $PWD\src\Vts.Test\Vts.Test.csproj -c Release`
+
+There are several PowerShell scripts (.ps1) in the root of the Vts folder that can also be used to build and test the projects.
+
+* BuildTestRelease.ps1 - This script calls the BuildTestReleaseMCCL.ps1 and BuildTestReleaseMATLAB.ps1 scripts to build and test all projects
+* BuildTestReleaseMCCL.ps1 - Builds and runs tests for the .NET Standard version of the Vts and the Monte Carlo projects
+* BuildTestReleaseMATLAB.ps1 - Builds and runs tests for the Desktop (.NET Framework) version of the Vts and creates the MATLAB interop files
+* RunMATLABUnitTests.ps1 - Runs the unit tests for the MATLAB interop, this script is called by the BuildTestReleaseMATLAB.ps1 script
+
+BuildTestReleaseMCCL.ps1 and BuildTestReleaseMATLAB.ps1 scripts create release versions of the MCCL application and the MATLAB package, these releases (zip files) can be found in the release folder after the scripts have been run.
+
+To build the entire solution in Debug and Release, right click the BuildTestRelease.ps1 file and select "Run with PowerShell". Note: This script file will delete the publish and release folders.
+
+The Desktop (.NET Framework) unit test results are output to 2 XML files in the root folder, TestResult-Vts-Debug.xml and TestResult-Vts-Release.xml.
+
+Each of the script files can be run separately but RunMATLABUnitTests.ps1 does require that BuildTestReleaseMATLAB.ps1 has been run at least once before it can be run successfully.
+
+The MCCL command-line application can be accessed here:
+ ..\VTS\publish\local
+and can be executed using: 
+`dotnet mc.dll help`
+
+This will bring up the help for the MCCL with of help topics and sample usage.
+
+There are also folders for the 3 main platforms and these files are packaged in the zip files located in the release folder.
+ ..\VTS\publish\win-x64
+ ..\VTS\publish\osx-x64
+ ..\VTS\publish\linux-x64
