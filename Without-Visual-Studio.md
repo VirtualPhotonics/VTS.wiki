@@ -39,49 +39,45 @@ There are also folders for the 3 main platforms and these files are packaged in 
 
 The main VTS project is a .NET Standard library and can be built from the command line (or PowerShell) using dotnet build. Open the command-line window or PowerShell window in the VTS folder. 
 
-`dotnet build src/Vts/Vts.csproj -c Debug`
-
-`dotnet build src/Vts/Vts.csproj -c Release`
+```
+dotnet build src/Vts/Vts.csproj -c Debug
+dotnet build src/Vts/Vts.csproj -c Release
+```
  
 The Monte Carlo command-line (MCCL) application and the post processor application are .NET Core and can also be built using dotnet build:
 
-`dotnet build src/Vts.MonteCarlo.CommandLineApplication/Vts.MonteCarlo.CommandLineApplication.csproj -c Debug`
-
-`dotnet build src/Vts.MonteCarlo.CommandLineApplication/Vts.MonteCarlo.CommandLineApplication.csproj -c Release`
-
-`dotnet build src/Vts.MonteCarlo.PostProcessor/Vts.MonteCarlo.PostProcessor.csproj -c Debug`
-
-`dotnet build src/Vts.MonteCarlo.PostProcessor/Vts.MonteCarlo.PostProcessor.csproj -c Release`
+```
+dotnet build src/Vts.MonteCarlo.CommandLineApplication/Vts.MonteCarlo.CommandLineApplication.csproj -c Debug
+dotnet build src/Vts.MonteCarlo.CommandLineApplication/Vts.MonteCarlo.CommandLineApplication.csproj -c Release
+dotnet build src/Vts.MonteCarlo.PostProcessor/Vts.MonteCarlo.PostProcessor.csproj -c Debug
+dotnet build src/Vts.MonteCarlo.PostProcessor/Vts.MonteCarlo.PostProcessor.csproj -c Release
+```
 
 The unit tests can be run using dotnet build and dotnet test on the test projects:
 
 **Vts Tests**
 
-`dotnet build src/Vts.Test/Vts.Test.csproj -c Debug`
-
-`dotnet build src/Vts.Test/Vts.Test.csproj -c Release`
-
-`dotnet test src/Vts.Test/Vts.Test.csproj -c Debug`
-
-`dotnet test src/Vts.Test/Vts.Test.csproj -c Release`
+```
+dotnet build src/Vts.Test/Vts.Test.csproj -c Debug
+dotnet build src/Vts.Test/Vts.Test.csproj -c Release
+dotnet test src/Vts.Test/Vts.Test.csproj -c Debug
+dotnet test src/Vts.Test/Vts.Test.csproj -c Release
+```
 
 **MCCL Tests**
 
-`dotnet build src/Vts.MonteCarlo.CommandLineApplication.Test/Vts.MonteCarlo.CommandLineApplication.Test.csproj -c Debug`
-
-`dotnet build src/Vts.MonteCarlo.CommandLineApplication.Test/Vts.MonteCarlo.CommandLineApplication.Test.csproj -c Release`
-
-`dotnet test src/Vts.MonteCarlo.CommandLineApplication.Test/Vts.MonteCarlo.CommandLineApplication.Test.csproj -c Debug`
-
-`dotnet test src/Vts.MonteCarlo.CommandLineApplication.Test/Vts.MonteCarlo.CommandLineApplication.Test.csproj -c Release`
+```
+dotnet build src/Vts.MonteCarlo.CommandLineApplication.Test/Vts.MonteCarlo.CommandLineApplication.Test.csproj -c Debug
+dotnet build src/Vts.MonteCarlo.CommandLineApplication.Test/Vts.MonteCarlo.CommandLineApplication.Test.csproj -c Release
+dotnet test src/Vts.MonteCarlo.CommandLineApplication.Test/Vts.MonteCarlo.CommandLineApplication.Test.csproj -c Debug
+dotnet test src/Vts.MonteCarlo.CommandLineApplication.Test/Vts.MonteCarlo.CommandLineApplication.Test.csproj -c Release
+```
 
 **MCPP Tests**
 
-`dotnet build src/Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Test.csproj -c Debug`
-
-`dotnet build src/Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Test.csproj -c Release`
-
-`dotnet test src/Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Test.csproj -c Debug`
-
-`dotnet test src/Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Test.csproj -c Release`
-
+```
+dotnet build src/Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Test.csproj -c Debug
+dotnet build src/Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Test.csproj -c Release
+dotnet test src/Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Test.csproj -c Debug
+dotnet test src/Vts.MonteCarlo.PostProcessor.Test/Vts.MonteCarlo.PostProcessor.Test.csproj -c Release
+```
