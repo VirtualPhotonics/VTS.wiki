@@ -15,7 +15,8 @@ sudo apt-get install -y apt-transport-https
 sudo apt-get update 
 sudo apt-get install -y dotnet-runtime-3.1
 sudo apt-get install -y dotnet-sdk-3.1
-```* An installation of powershell, on Ubuntu 19.04 the commands are:
+```
+* An installation of powershell, on Ubuntu 19.04 the commands are:
 ```
 # Download the Microsoft repository GPG keys
 wget -q https://packages.microsoft.com/config/ubuntu/18.04/packages-microsoft-prod.deb
