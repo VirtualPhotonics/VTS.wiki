@@ -6,17 +6,31 @@ sudo apt-get install git
 git config --global user.name "yournamehere"
 git config --global user.email "youremailaddresshere" 
 ```
-* An installation of mono 
+* An installation of dotnet 3.1 runtime, on Ubuntu 18.04 the commands are:
 ```
-sudo apt-get install mono-complete
-``` 
-* An installation of monodevelop (optional). Follow the instructions on the link: http://www.mono-project.com/download/stable/#download-lin.  In case the website goes away, commands are:
-```
-sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
-echo "deb http://download.mono-project.com/repo/ubuntu stable-xenial main" | sudo tee /etc/apt/sources.list.d/mono-official-stable.list
+wget https://packages.microsoft.com/config/ubuntu/18.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
+sudo dpkg -i packages-microsoft-prod.deb
 sudo apt-get update
-sudo apt-get install mono-devel
+sudo apt-get install -y apt-transport-https 
+sudo apt-get update 
+sudo apt-get install -y dotnet-runtime-3.1
+sudo apt-get install -y dotnet-sdk-3.1
+```* An installation of powershell, on Ubuntu 19.04 the commands are:
 ```
+# Download the Microsoft repository GPG keys
+wget -q https://packages.microsoft.com/config/ubuntu/18.04/packages-microsoft-prod.deb
+# Register the Microsoft repository GPG keys
+sudo dpkg -i packages-microsoft-prod.deb
+# Update the list of products
+sudo apt-get update
+# Enable the "universe" repositories
+sudo add-apt-repository universe
+# Install PowerShell
+sudo apt-get install -y powershell
+# Start PowerShell
+pwsh
+```
+
 ## Getting the Source Code
 Clone the source code from GitHub using the command:
 ```
@@ -24,17 +38,12 @@ git clone https://github.com/VirtualPhotonics/vts.git
 ```
 This will create a directory "vts" in your current directory.
 ## Building the Code    
-* Using Monodevelop:
-  * Bring up MonoDevelop and open solution Vts-Mono.sln in vts/src
-  * In Edit->Preferences->Projects->Build, check "build with MSBuild instead of xbuild"
-  * Right click "Vts-Mono" in left column window and select "Rebuild Vts-Mono".
-  * To execute any application, click on project (e.g. Vts.MonteCarlo.CommandLineApplication) and select "Options".  Under "Run" "General" input any "Parameters" the application (e.g. infile=infile_one_layer_all_detectors.txt).
-  * To execute any unit tests (notated by a ending ".Test"), right click and select "Run Item".
-* Using commandline:
+* Using powershell:
 ```
 cd vts
-./GetMonoLibs.sh
-./MonoBuild.sh
+pwsh
+./BuildTestRelease.ps1 
+exit
 ```
 To execute any application, e.g. Monte Carlo CommandLine (MCCL):
 ```
@@ -42,10 +51,10 @@ cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug
 ```
 To generate sample infiles for MCCL
 ```
-mono mc.exe geninfiles
+dotnet mc.dll geninfiles
 ```
 To run MCCL with sample infile
 ``` 
-mono mc.exe infile=infile_one_layer_all_detectors.txt
+dotnet mc.dll infile=infile_one_layer_all_detectors.txt
 ```
 
