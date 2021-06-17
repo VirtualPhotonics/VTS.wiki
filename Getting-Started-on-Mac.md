@@ -1,13 +1,26 @@
+These instructions describe how to clone the source code on Mac and build it
+
 ## Prerequisites
-* An installation of git.  To install on El Capitan, download from [git-scm.com](https://www.git-scm.com/) and install.  Bring up a terminal window and type
+* To install git in MacOS Catalina, macOS Big Sur, and MacOS Mojave, bring up a terminal window
 ```
-git --version
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
+brew doctor
+brew install git
 ```
-A window will pop-up asking to install the git developers tools -> click "Install".  Now the command "git --version" should show the version of git installed.
-* An installation of mono.  Download from [mono-project.com](http://www.mono-project.com/) and install.  To get terminal commandline capabilities for mono, type
+* To install in MacOS High Sierra, Sierra, El Capitan, and earlier, bring up a terminal window
 ```
-export PATH=/Library/Frameworks/Mono.framework/Versions/Current/bin/:${PATH}
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+brew doctor
+brew install git
 ```
+
+* An installation of dotnet core 3.1 runtime for MacOS (https://dotnet.microsoft.com/download/dotnet-core/3.1)
+* An installation of powershell, on OSX the commands are:
+```
+brew cask install powershell
+pwsh
+```
+More instructions to install powershell can be found [here](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-core-on-macos?view=powershell-6)
 
 ## Getting the Source Code
 Clone the source code from GitHub using the command:
@@ -15,23 +28,24 @@ Clone the source code from GitHub using the command:
 git clone https://github.com/VirtualPhotonics/vts.git
 ```
 This will create a directory "vts" in your current directory.
-
 ## Building the Code    
-* Using commandline:
+* Using powershell:
 ```
 cd vts
-./GetMonoLibs.sh
-./MonoBuild.sh
+pwsh
+./BuildTestRelease.ps1 
+exit
 ```
+
 To execute any application, e.g. Monte Carlo CommandLine (MCCL):
 ```
 cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug
 ```
 To generate sample infiles for MCCL
 ```
-mono mc.exe geninfiles
+dotnet mc.dll geninfiles
 ```
 To run MCCL with sample infile
 ``` 
-mono mc.exe infile=infile_one_layer_all_detectors.txt
+dotnet mc.dll infile=infile_one_layer_all_detectors.txt
 ```
