@@ -1,12 +1,10 @@
 ## Prerequisites
 * We assume you have Git installed locally (https://git-scm.com/) or any application like SourceTree (https://www.sourcetreeapp.com) for visualizing Git repositories.
 * Create a GitHub account if you would like to contribute to the project, click Sign up at the top of this page.
-* The main solution **Vts.sln** contains a .NET Standard 2.0 project so you will need Visual Studio 2017 and all the latest updates and service packs. If .NET Standard 2.0 is still not recognized install the [.NET Core 2.0 SDK](https://www.microsoft.com/net/download/windows)
+* The main solution **Vts.sln** contains a .NET Standard 2.1 project so you will need Visual Studio 2019 and all the latest updates and service packs. If .NET Standard 2.1 is still not recognized install the [.NET Core 2.1 SDK](https://dotnet.microsoft.com/download/dotnet/2.1)
 * The solution requires the .NET Framework 2.6.1 if you do not have a version of Visual Studio including this framework or to build without Visual Studio, download the following:
-  * [.NET 4.6.1 Framework](https://www.microsoft.com/en-us/download/details.aspx?id=49981)
-  * [Microsoft Build Tools 2017](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=15)
-    **OR** [Microsoft Build Tools 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48159)
-  * [.NET Framework 4.6.1 targeting Pack](https://www.microsoft.com/en-us/download/details.aspx?id=49978)
+  * [.NET 4.8 Framework](https://dotnet.microsoft.com/download/dotnet-framework/net48)
+  * [Microsoft Build Tools 2019](https://visualstudio.microsoft.com/downloads/)
 
 ## Additional Resources
 Proud to use:<br/>
