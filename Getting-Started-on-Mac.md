@@ -14,7 +14,7 @@ brew doctor
 brew install git
 ```
 
-* An installation of dotnet core 3.1 runtime for MacOS (https://dotnet.microsoft.com/download/dotnet-core/3.1)
+* An installation of dotnet core 5.0 runtime for MacOS (https://dotnet.microsoft.com/download/dotnet/5.0)
 * An installation of powershell, on OSX the commands are:
 ```
 brew cask install powershell
@@ -39,13 +39,13 @@ exit
 
 To execute any application, e.g. Monte Carlo CommandLine (MCCL):
 ```
-cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug
+cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug/net5.0/
 ```
 To generate sample infiles for MCCL
 ```
-dotnet mc.dll geninfiles
+./mc geninfiles
 ```
 To run MCCL with sample infile
-``` 
-dotnet mc.dll infile=infile_one_layer_all_detectors.txt
+```
+./mc infile=infile_one_layer_all_detectors.txt
 ```
