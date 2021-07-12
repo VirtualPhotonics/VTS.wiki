@@ -3,13 +3,13 @@ When contributing to the VTS please follow the coding conventions detailed below
 ### Definitions:
 * __Camel Case:__ Naming convention where the first letter of each word is capitalized with the exception of the first letter. Example: __thisIsCamelCased__
 * __Pascal Case:__ Naming convention where the first letter of each work is capitalized including the first letter. Example: __ThisIsPascalCased__
-* __Underscore Delimited:__ Naming convention that places underscores between the words and the first letter of each word can be capitalized. Example: __This_Is_Underscore_Delimited__<br />
+* __Underscore Delimited:__ Naming convention that places underscores between the words and the first letter of each word can be capitalized. Example: __This_Is_Underscore_Delimited__ and __This_is_underscore_delimited__<br />
 
 These are the only naming conventions that should be used in the VTS and apply to different aspects of the code defined below.
 * __Private fields__ should be prefixed with an underscore and camel cased (Note that at the start of the VTS development these fields were Pascal cased but going forward they will be camel cased).
-* __Member variables__, __parameters__ and __local variables</strong> should be camel cased.
+* __Member variables__, __parameters__ and __local__ variables</strong> should be camel cased.
 * __properties__, __functions__, __events__, __classes__ and __protected variables__ should be Pascal cased.
-* __Test methods__ should be underscore delimited.
+* __Test methods__ should be underscore delimited with an uppercase on the first letter of the first word, the rest lower case.
 * __Interfaces__ should be prefixed with an 'I'.
 ## Code Ordering
 Internal and external members should be grouped together in the source file and ordered as follows, __Static__ should come before __Instance__:
