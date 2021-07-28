@@ -23,7 +23,7 @@ The [Silverlight GUI](https://github.com/VirtualPhotonics/Vts.Silverlight/wiki) 
 
 *  Select Projects and click the checkbox next to Vts
 
-[Comment]![Project Reference](/VirtualPhotonics/VTS/wiki/images/Including-the-WPF-GUI-Project-Reference.png)
+<!--- ![Project Reference](/VirtualPhotonics/VTS/wiki/images/Including-the-WPF-GUI-Project-Reference.png) --->
 
 * Rebuild the solution.
 * To set Vts.Gui.Wpf as the startup project, right click and select "Set as StartUp Project".
