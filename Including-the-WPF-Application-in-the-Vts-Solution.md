@@ -7,7 +7,7 @@ The [Silverlight GUI](https://github.com/VirtualPhotonics/Vts.Silverlight/wiki) 
 * Close the solution and open the Vts Solution:
     * For Visual Studio 2017 open the solution **_\Vts\src\Vts.sln_**
     * For older Visual Studio versions open the solution **_\Vts\src\Vts-VS2010-2015-Compatible.sln_**
-* Click on the ''app'' folder or you can create a ''gui'' folder and select "Add" > "Existing Project..."
+* Click on the ''apps'' folder or you can create a ''gui'' folder and select "Add" > "Existing Project..."
 
 ![Add WPF Project](/VirtualPhotonics/VTS/wiki/images/Including-the-WPF-GUI.png)
 
