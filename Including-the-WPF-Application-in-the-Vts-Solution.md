@@ -1,7 +1,7 @@
 The [Silverlight GUI](https://github.com/VirtualPhotonics/Vts.Silverlight/wiki) was recently removed from the Vts Solution so there is currently no integrated GUI application. We have a [WPF application](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/wiki) that replaces all the functionality of the Silverlight application but this is a separate repository. Here are the steps to include this GUI in the Vts Solution.
 
 * [Clone](https://github.com/VirtualPhotonics/VTS/wiki/Getting-Started-in-Windows) the Vts Solution.
-* [Clone](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/wiki/Getting-Started) the WPF Solution into the same folder.
+* [Clone](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/wiki/Getting-Started) the WPF Solution (can be into the same folder or a separate one).
 * Open the Vts.Gui.Wpf solution in Visual Studio ( **_\Vts.Gui.Wpf\Vts.Gui.Wpf.sln_** ).
 * Rebuild the solution to bring in the NuGet Packages.
 * Close the solution and open the Vts Solution:
