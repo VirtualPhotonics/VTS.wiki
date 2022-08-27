@@ -18,8 +18,7 @@
     * [FAQ](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-FAQ)
 * [VTS MATLAB](/VirtualPhotonics/VTS/wiki/VTS-MATLAB)
 * [WPF Application](/VirtualPhotonics/Vts.Gui.Wpf/wiki)
-* [Latest Downloads](https://github.com/VirtualPhotonics/VTS/releases/tag/Version_7.0)
-* [Releases](/VirtualPhotonics/VTS/releases)
+* [Downloads & Latest Release](/VirtualPhotonics/VTS/releases)
 
 ### Getting Started with the Code
 * [Linux](/VirtualPhotonics/VTS/wiki/Getting-Started-on-Linux)
