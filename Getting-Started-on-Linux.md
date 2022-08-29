@@ -6,7 +6,7 @@ sudo apt-get install git
 git config --global user.name "yournamehere"
 git config --global user.email "youremailaddresshere"
 ```
-* An installation of dotnet 6.0 runtime, for Ubuntu 22.04 the commands are documented [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu).
+* An installation of dotnet 6.0 runtime, for Ubuntu the commands are documented [here](https://docs.microsoft.com/en-us/dotnet/core/install/linux-ubuntu).
 
 * An installation of powershell, on Ubuntu 22.04 the commands are:
 ```
