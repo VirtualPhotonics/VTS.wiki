@@ -30,9 +30,10 @@
 * [Compile & Run the VTS](https://github.com/VirtualPhotonics/VTS/wiki/Compile-and-run-the-VTS)
 * [Including the WPF GUI](/VirtualPhotonics/VTS/wiki/Including-the-WPF-Application-in-the-Vts-Solution)
 * [Adding a Forward Solver](/VirtualPhotonics/VTS/wiki/Adding-a-New-Forward-Solver-to-the-VTS)
+
 ### Discussions
 * [Google Group](https://groups.google.com/forum/#!forum/virtual-photonics)
-* [CodePlex Discussion (Archive)](http://virtualphotonics.codeplex.com/discussions)
+
 ### Additional Resources
 * [Without Visual Studio](https://github.com/VirtualPhotonics/VTS/wiki/Without-Visual-Studio)
 * [XML Comments](/VirtualPhotonics/VTS/wiki/Visual-Studio-XML-Comment-Tags)
