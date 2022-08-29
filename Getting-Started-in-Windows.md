@@ -4,7 +4,6 @@
 * The main solution **Vts.sln** contains a .NET Standard 2.1 project and multiple .NET 6.0 projects so you will need Visual Studio 2022 or Visual Studio Code and all the latest updates and service packs. 
 * The solution also requires the .NET Framework 4.8 if you do not have a version of Visual Studio including this framework or to build without Visual Studio, download the following:
   * [.NET 4.8 Framework](https://dotnet.microsoft.com/download/dotnet-framework/net48)
-  * [Microsoft Build Tools 2019](https://visualstudio.microsoft.com/downloads/)
   * [.NET 6.0 SDK](https://dotnet.microsoft.com/download/dotnet/6.0)
 
 ## Additional Resources
