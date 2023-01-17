@@ -2,7 +2,7 @@
 The VTS (Virtual Tissue Simulator) is an open source library for .NET that was designed as a modular and scale-able platform to provide an integrated suite of computational tools to define, solve, visualize, and analyze relevant forward and inverse radiative transport problems in Biomedical Optics.
 
 ## How do I install the VTS library?
-The best way to include the VTS library in your application is to use [NuGet](https://www.nuget.org/packages/VirtualPhotonics.Vts/). In Visual Studio under Tools, bring up the NuGet Package Manager and search for Vts.
+The best way to include the VTS library in your application is to use [NuGet](https://www.nuget.org/packages/VirtualPhotonics.Vts/). In Visual Studio under Tools, go to NuGet Package Manager and select Manage NuGet packages for solution...
 
 ![Nuget](/VirtualPhotonics/VTS/wiki/images/VTS-Nuget-package.png)
 
