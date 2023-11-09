@@ -1,4 +1,4 @@
-There are a few repositories that use the VTS Library and it can be useful to pull these into the VTS solution for testing and validation purposes. Here are the steps to include the WPF GUI in the VTS Solution.
+Some of our repositories reference the VTS Library from NuGet and it can be useful to pull these into the VTS solution to reference the project directly. This can help when making changes to the VTS Library that will be used in the application or for testing and validation purposes. Here are the steps to include the WPF GUI in the VTS Solution.
 
 * [Clone](https://github.com/VirtualPhotonics/VTS/wiki/Getting-Started-in-Windows) the Vts Solution.
 * [Clone](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/wiki/Getting-Started) the WPF Solution (can be into the same folder or a separate one).
