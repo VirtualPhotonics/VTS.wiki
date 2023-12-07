@@ -33,7 +33,8 @@
 * [Adding a Forward Solver](/VirtualPhotonics/VTS/wiki/Adding-a-New-Forward-Solver-to-the-VTS)
 
 ### Discussions
-* [Google Group](https://groups.google.com/forum/#!forum/virtual-photonics)
+* [VTS Discussion](https://github.com/VirtualPhotonics/Vts/discussions)
+* [General Discussion](https://github.com/orgs/VirtualPhotonics/discussions)
 
 ### Additional Resources
 * [Without Visual Studio](https://github.com/VirtualPhotonics/VTS/wiki/Without-Visual-Studio)
