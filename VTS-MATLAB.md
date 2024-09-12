@@ -15,6 +15,7 @@ Click "VTS Toolbox" under "Supplemental Software" on the left hand panel
 ![MATLAB Documentation](/VirtualPhotonics/VTS/wiki/images/Getting-Started-MATLAB_VTSDocumentation.PNG)
 
 Click on "Getting Started with the VTS Toolbox" for information about accessing the VTS library from MATLAB. There are also links for "Functions", that describes the VTS functions that have MATLAB interoperability, and "VTS Examples" that provides demos of VTS Solvers and VTS Monte Carlo calls.
+![Getting-Started-MATLAB_VTS-Examples](https://github.com/user-attachments/assets/55cbf277-2341-473b-a2b8-80bac6f5e56b)
 
 Note: If you do not have the latest version of MATLAB or your version is prior to R2022b, download an older release of the [MATLAB package (Version 8.0)](https://github.com/VirtualPhotonics/VTS/releases/tag/Version_8.0) and use .NET Framework 4.8 - download [here](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48)<br/>
 The minimum MATLAB version for this release is R2019b.
