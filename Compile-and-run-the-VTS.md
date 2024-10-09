@@ -1,17 +1,6 @@
 Once you have pulled the source code from GitHub, you are ready to bring up the code, compile and run the software.
 * Browse to the directory where you cloned the VTS from GitHub and open the solution file in Visual Studio &lt;clone_root&gt;\Vts\src\Vts.sln
 
-![Solution Explorer](/VirtualPhotonics/VTS/wiki/images/Compile-and-run-the-VTS_Solution-Explorer.png)
-* If you installed the NuGet package manager, either bring in the required packages or&nbsp;allow the packages to&nbsp;download automaticallly, go to tools, Library Package Manager, Package Manager Settings.
+* Go to the Build menu and select Rebuild Solution, this will bring in all the NuGet packages and rebuild all the projects in the solution.
 
-![NuGet Package Manager](/VirtualPhotonics/VTS/wiki/images/Compile-and-run-the-VTS_NuGet-Package-Manager.png)
-
-* Check the __"Allow NuGet to download missing packages"__ checkbox.
-
-![NuGet Package Manager Settings](/VirtualPhotonics/VTS/wiki/images/Compile-and-run-the-VTS_NuGet-Package-Manager-Settings.png)
-
-* Rebuild Solution in Visual Studio (Build menu, Rebuild Solution)
-
-* Once you have built the VTS there will be a __build__ folder at the root of the Vts folder. This folder contains the build versions of all the applications and core dll. If you run the batch file __BuildTestRelease.bat__ as Administrator from the root folder, this will build all Solution Configurations as well as creating the package releases for MCCL and MATLAB (zip files). For more information about the batch files see [Build, Test and Run the VTS without Visual Studio](/VirtualPhotonics/VTS/wiki/Without-Visual-Studio).
-
-![Build folder](/VirtualPhotonics/VTS/wiki/images/Compile-and-run-the-VTS_build-folder.png)
+* Once you have built the VTS, you can run all the unit tests to make sure everything is working. The MCCL application is included in the solution so it can be used to test the VTS library. If you would like to bring in the WPF GUI for modifying the code, follow the directions [Including the WPF Application in the Vts Solution](https://github.com/VirtualPhotonics/VTS/wiki/Including-the-WPF-Application-in-the-Vts-Solution). 
