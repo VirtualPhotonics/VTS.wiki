@@ -29,7 +29,6 @@
 
 ### Contributing
 * [Coding Conventions](/VirtualPhotonics/VTS/wiki/Coding-Conventions)
-* [Compile & Run the VTS](https://github.com/VirtualPhotonics/VTS/wiki/Compile-and-run-the-VTS)
 * [Including the WPF GUI](/VirtualPhotonics/VTS/wiki/Including-the-WPF-Application-in-the-Vts-Solution)
 * [Adding a Forward Solver](/VirtualPhotonics/VTS/wiki/Adding-a-New-Forward-Solver-to-the-VTS)
 
