@@ -20,6 +20,7 @@
   * [References](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-References)
   * [FAQ](/VirtualPhotonics/Vts.MonteCarlo/wiki/MCCL-FAQ)
   * [Downloads & Latest Release](/VirtualPhotonics/Vts.MonteCarlo/releases)
+* [VTS GUI Application](https://github.com/VirtualPhotonics/Vts.Gui.Wpf/wiki)
 
 ### Getting Started with the Code
 * [Linux](/VirtualPhotonics/VTS/wiki/Getting-Started-on-Linux)
