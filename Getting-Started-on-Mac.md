@@ -14,7 +14,7 @@ brew doctor
 brew install git
 ```
 
-* An installation of dotnet core 5.0 runtime for MacOS (https://dotnet.microsoft.com/download/dotnet/5.0)
+* An installation of dotnet core 8.0 runtime for MacOS (https://dotnet.microsoft.com/download/dotnet/8.0)
 * An installation of powershell, on OSX the commands are:
 ```
 brew install powershell
@@ -39,7 +39,7 @@ exit
 
 To execute any application, e.g. Monte Carlo CommandLine (MCCL):
 ```
-cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug/net5.0/
+8cd src/Vts.MonteCarlo.CommandLineApplication/bin/Debug/net8.0/
 ```
 To generate sample infiles for MCCL
 ```
