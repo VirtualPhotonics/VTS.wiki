@@ -1,10 +1,9 @@
 ## Prerequisites
 * We assume you have Git installed locally (https://git-scm.com/) or any application like SourceTree (https://www.sourcetreeapp.com) for visualizing Git repositories.
 * Create a GitHub account if you would like to contribute to the project, click Sign up at the top of this page.
-* The main solution **Vts.sln** contains a .NET Standard 2.1 project and multiple .NET 6.0 projects so you will need Visual Studio 2022 or Visual Studio Code and all the latest updates and service packs. 
-* The solution also requires the .NET Framework 4.8 if you do not have a version of Visual Studio including this framework or to build without Visual Studio, download the following:
-  * [.NET 4.8 Framework](https://dotnet.microsoft.com/download/dotnet-framework/net48)
-  * [.NET 6.0 SDK](https://dotnet.microsoft.com/download/dotnet/6.0)
+* The main solution **Vts.sln** contains multiple .NET 8.0 projects so you will need Visual Studio 2022 or Visual Studio Code and all the latest updates and service packs. 
+* If you do not have a version of Visual Studio with .NET 8.0 installed, or to build without Visual Studio, download the following:
+  * [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
 
 ## Additional Resources
 Proud to use:<br/>
@@ -23,7 +22,7 @@ Clone the source code from GitHub:
 ![GitBash](/VirtualPhotonics/VTS/wiki/images/getting-started-bash-clone.png)
 
 * Once the files are cloned, open the solution file in Visual Studio <clone_root>/Vts/src/Vts.sln
-* For intructions on building the software in Visual Studio go to [Compile and run the VTS](/VirtualPhotonics/VTS/wiki/Compile-and-run-the-VTS)
+* Go to the Build menu and select Rebuild Solution, this will bring in all the NuGet packages and rebuild all the projects in the solution.
 * It is possible to build the solution [without Visual Studio](/VirtualPhotonics/VTS/wiki/Without-Visual-Studio)
 
 Clone branch code from GitHub:
