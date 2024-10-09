@@ -1,6 +1,6 @@
 # Getting Started with the VTS in MATLAB
 ### Prerequisites
-.NET 6.0 - download [here](https://dotnet.microsoft.com/en-us/download/dotnet/6.0)<br/>
+.NET 8.0 - download [here](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)<br/>
 MATLAB (R2022b and above)
 
 __Note: Calling the VTS libraries from MATLAB will only work on the Windows version of MATLAB__
