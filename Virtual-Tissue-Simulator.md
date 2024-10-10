@@ -11,4 +11,4 @@ Alternatively you can install using the NuGet [Package Manager Console](https://
 Install-Package VirtualPhotonics.Vts
 ```
 ## Documentation
-**For the MSDN style developer documentation, download:** [VtsDocumentation.chm](https://github.com/VirtualPhotonics/VTS/releases/download/Version_9.0/VtsDocumentation.chm)
+**For the developer documentation, click [here](https://virtualphotonics.github.io/VTS/vts/)**
