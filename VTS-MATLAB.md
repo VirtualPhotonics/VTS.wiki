@@ -1,4 +1,5 @@
-# Getting Started with the VTS in MATLAB
+# VTS MATLAB Interoperability
+## Getting Started with the VTS in MATLAB
 ### Prerequisites
 .NET 8.0 - download [here](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)<br/>
 MATLAB (R2022b and above)
