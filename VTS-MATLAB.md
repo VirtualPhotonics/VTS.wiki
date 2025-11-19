@@ -8,7 +8,7 @@ MATLAB (R2023a and above)
 * __Accessing the VTS libraries from MATLAB works in Windows, Mac and Linux. Prior to MATLAB version 2023a it only worked in the Windows version of MATLAB (See [MathWorks](https://www.mathworks.com/help/compiler_sdk/dotnet/matlab-builder-ne-prerequisites.html))__
 
 * __If you do not have the latest version of MATLAB or your version is prior to R2022b, download an older release of the [MATLAB package (Version 8.0)](https://github.com/VirtualPhotonics/VTS/releases/tag/Version_8.0) and use .NET Framework 4.8 - download [here](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48)<br/>__
-__The minimum MATLAB version for this release is R2019b and it will only work on Windows.__
+__The minimum MATLAB version for version 8.0 is R2019b and it will only work on Windows.__
 
 ### Installation:
 Download the latest version of the [VTS MATLAB Package](/VirtualPhotonics/VTS/releases) and extract it to a folder. Go into MATLAB and set this folder to the current folder.
