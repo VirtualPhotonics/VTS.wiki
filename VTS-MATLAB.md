@@ -13,6 +13,8 @@ __The minimum MATLAB version for version 8.0 is R2019b and it will only work on 
 ### Installation:
 Download the latest version of the [VTS MATLAB Package](/VirtualPhotonics/VTS/releases) and extract it to a folder. Go into MATLAB and set this folder to the current folder.
 
+On Linux: Make sure structures folder has execute priveleges "chmod 755 vts/structures".
+
 To access the MATLAB documentation, go to the Home tab, click on "Help", then "Documentation"
 ![MATLAB Documentation](/VirtualPhotonics/VTS/wiki/images/Getting-Started-MATLAB_Documentation.png)
 
