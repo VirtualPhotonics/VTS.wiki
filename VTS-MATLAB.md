@@ -22,12 +22,12 @@ Click "VTS Toolbox" on the left hand panel
 ![MATLAB Documentation](/VirtualPhotonics/VTS/wiki/images/Getting-Started-MATLAB_VTSDocumentation.PNG)
 
 Click on "Getting Started with the VTS Toolbox" for information about accessing the VTS library from MATLAB. There are also links for "Functions", that describes the VTS functions that have MATLAB interoperability, and "VTS Examples" that provides demos of VTS Solvers and VTS Monte Carlo calls.
-![Getting-Started-MATLAB_VTS-Examples](https://github.com/user-attachments/assets/55cbf277-2341-473b-a2b8-80bac6f5e56b)
+![Getting-Started-MATLAB_VTS-Examples](https://github.com/user-attachments/assets/d3583e3a-559d-4a4c-9d72-a0fa2d93ac92)
 
 Solver Demo
 
-![Getting-Started-MATLAB_VTS-Examples-Solver-Demo](https://github.com/user-attachments/assets/2b09af57-aee7-44b0-965e-f67e1dcbc5f8)
+![Getting-Started-MATLAB_VTS-Examples-Solver-Demo](https://github.com/user-attachments/assets/ceb74df1-115e-4812-922f-eda05a56cb03)
 
 Monte Carlo Demo
 
-![Getting-Started-MATLAB_VTS-Examples-Monte-Carlo-Demo](https://github.com/user-attachments/assets/9af2eb80-f67f-41c2-bfa2-1e531c0f4418)
+![Getting-Started-MATLAB_VTS-Examples-Monte-Carlo-Demo](https://github.com/user-attachments/assets/612d4892-d5ed-4a81-a96f-e5c9b3ad29fd)
