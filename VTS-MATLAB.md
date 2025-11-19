@@ -1,11 +1,16 @@
 # VTS MATLAB Interoperability
 ## Getting Started with the VTS in MATLAB
-### Prerequisites
+### Prerequisites:
 .NET 8.0 - download [here](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)<br/>
-MATLAB (R2022b and above)
+MATLAB (R2023a and above)
 
-__Note: Calling the VTS libraries from MATLAB will only work on the Windows version of MATLAB__
+### Notes:
+* __Accessing the VTS libraries from MATLAB works in Windows, Mac and Linux. Prior to MATLAB version 2023a it only worked in the Windows version of MATLAB (See [MathWorks](https://www.mathworks.com/help/compiler_sdk/dotnet/matlab-builder-ne-prerequisites.html))__
 
+* __If you do not have the latest version of MATLAB or your version is prior to R2022b, download an older release of the [MATLAB package (Version 8.0)](https://github.com/VirtualPhotonics/VTS/releases/tag/Version_8.0) and use .NET Framework 4.8 - download [here](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48)<br/>__
+__The minimum MATLAB version for this release is R2019b and it will only work on Windows.__
+
+### Installation:
 Download the latest version of the [VTS MATLAB Package](/VirtualPhotonics/VTS/releases) and extract it to a folder. Go into MATLAB and set this folder to the current folder.
 
 To access the MATLAB documentation, go to the Home tab, click on "Help", then "Documentation"
@@ -25,6 +30,3 @@ Solver Demo
 Monte Carlo Demo
 
 ![Getting-Started-MATLAB_VTS-Examples-Monte-Carlo-Demo](https://github.com/user-attachments/assets/9af2eb80-f67f-41c2-bfa2-1e531c0f4418)
-
-Note: If you do not have the latest version of MATLAB or your version is prior to R2022b, download an older release of the [MATLAB package (Version 8.0)](https://github.com/VirtualPhotonics/VTS/releases/tag/Version_8.0) and use .NET Framework 4.8 - download [here](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48)<br/>
-The minimum MATLAB version for this release is R2019b.
