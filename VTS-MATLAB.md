@@ -16,7 +16,7 @@ Download the latest version of the [VTS MATLAB Package](/VirtualPhotonics/VTS/re
 To access the MATLAB documentation, go to the Home tab, click on "Help", then "Documentation"
 ![MATLAB Documentation](/VirtualPhotonics/VTS/wiki/images/Getting-Started-MATLAB_Documentation.png)
 
-Click "VTS Toolbox" under "Supplemental Software" on the left hand panel
+Click "Supplemental Software" on the left hand panel
 ![MATLAB Documentation](/VirtualPhotonics/VTS/wiki/images/Getting-Started-MATLAB_SupplementalSoftware.PNG)
 ![MATLAB Documentation](/VirtualPhotonics/VTS/wiki/images/Getting-Started-MATLAB_VTSDocumentation.PNG)
 
