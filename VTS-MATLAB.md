@@ -18,6 +18,7 @@ To access the MATLAB documentation, go to the Home tab, click on "Help", then "D
 
 Click "Supplemental Software" on the left hand panel
 ![MATLAB Documentation](/VirtualPhotonics/VTS/wiki/images/Getting-Started-MATLAB_SupplementalSoftware.PNG)
+Click "VTS Toolbox" on the left hand panel
 ![MATLAB Documentation](/VirtualPhotonics/VTS/wiki/images/Getting-Started-MATLAB_VTSDocumentation.PNG)
 
 Click on "Getting Started with the VTS Toolbox" for information about accessing the VTS library from MATLAB. There are also links for "Functions", that describes the VTS functions that have MATLAB interoperability, and "VTS Examples" that provides demos of VTS Solvers and VTS Monte Carlo calls.
