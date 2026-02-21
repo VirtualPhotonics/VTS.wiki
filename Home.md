@@ -24,6 +24,17 @@ In addition, for any work that utilizes the Virtual Photonics Monte Carlo softwa
 
 __Carole K. Hayakawa, Lisa Malenfant, Janaka C. Ranasinghesagara, David J. Cuccia, Jerome Spanier, Vasan Venugopalan, "MCCL: an open-source software application for Monte Carlo simulations of radiative transport," J. Biomed. Opt. 27(8) 083005 (12 April 2022) https://doi.org/10.1117/1.JBO.27.8.083005__
 
+<pre><code>@article{Hayakawa2022,
+  author  = {Hayakawa, Carole K. and Malenfant, Lisa and Ranasinghesagara, Janaka C. and Cuccia, David J. and Spanier, Jerome and Venugopalan, Vasan},
+  title   = {{MCCL}: an open-source software application for Monte Carlo simulations of radiative transport},
+  journal = {Journal of Biomedical Optics},
+  year    = {2022},
+  volume  = {27},
+  number  = {8},
+  pages   = {083005},
+  doi     = {10.1117/1.JBO.27.8.083005}
+}</code></pre>
+
 ## Virtual Tissue Simulator (VTS)
 The primary vehicle for the accomplishment of these goals is the ongoing development of the Virtual Tissue Simulator (VTS). The VTS is being designed as a modular and scalable platform to provide an integrated suite of computational tools to define, solve, visualize, and analyze relevant forward and inverse radiative transport problems in Biomedical Optics. We intend to develop specific Application ToolKits (ATKs) that will provide a user-interface customized for the simulation of issues specific to an application domain. Examples include Small Animal Imaging and Fiber Optic Probe development.
 
