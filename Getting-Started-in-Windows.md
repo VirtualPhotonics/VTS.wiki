@@ -1,9 +1,9 @@
 ## Prerequisites
 * We assume you have Git installed locally (https://git-scm.com/) or any application like SourceTree (https://www.sourcetreeapp.com) for visualizing Git repositories.
 * Create a GitHub account if you would like to contribute to the project, click Sign up at the top of this page.
-* The main solution **Vts.sln** contains multiple .NET 8.0 projects so you will need Visual Studio 2022 or Visual Studio Code and all the latest updates and service packs. 
-* If you do not have a version of Visual Studio with .NET 8.0 installed, or to build without Visual Studio, download the following:
-  * [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
+* The main solution **Vts.sln** contains multiple .NET 10.0 projects so you will need Visual Studio 2022 or Visual Studio Code and all the latest updates and service packs. 
+* If you do not have a version of Visual Studio with .NET 10.0 installed, or to build without Visual Studio, download the following:
+  * [.NET 10.0 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
 
 ## Additional Resources
 Proud to use:<br/>
