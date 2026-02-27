@@ -14,7 +14,7 @@ brew doctor
 brew install git
 ```
 
-* An installation of dotnet core 8.0 runtime for MacOS (https://dotnet.microsoft.com/download/dotnet/8.0)
+* An installation of dotnet core 10.0 runtime for MacOS (https://dotnet.microsoft.com/download/dotnet/10.0)
 * An installation of powershell, on OSX the commands are:
 ```
 brew install powershell
