@@ -1,8 +1,8 @@
 # VTS MATLAB Interoperability
 ## Getting Started with the VTS in MATLAB
 ### Prerequisites:
-.NET 8.0 - download [here](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)<br/>
-MATLAB (R2023a and above)
+.NET 10.0 - download [here](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)<br/>
+MATLAB (R2024a and above)
 
 ### Notes:
 * __Accessing the VTS libraries from MATLAB works in Windows, Mac and Linux. Prior to MATLAB version 2023a it only worked in the Windows version of MATLAB (See [MathWorks](https://www.mathworks.com/help/compiler_sdk/dotnet/matlab-builder-ne-prerequisites.html))__
